@@ -1,0 +1,5 @@
+name,location_type,district,area,address,routing_number,service_hours,is_sample
+Sonali Bank Local Office,branch,Dhaka,Motijheel,35-42 Motijheel Commercial Area Dhaka 1000,200274036,Sun-Thu 10:00 AM - 4:00 PM,1
+Sonali Bank Dhanmondi Branch,branch,Dhaka,Dhanmondi,House 12 Road 5 Dhanmondi Dhaka 1205,200261214,Sun-Thu 10:00 AM - 4:00 PM,1
+Sonali Bank Motijheel ATM Booth,atm,Dhaka,Motijheel,Head Office Premises Motijheel Dhaka 1000,,24 Hours,1
+Sonali Bank Agrabad Branch,branch,Chattogram,Agrabad,Agrabad Commercial Area Chattogram 4100,200150135,Sun-Thu 10:00 AM - 4:00 PM,1

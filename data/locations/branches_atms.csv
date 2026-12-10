@@ -1,0 +1,113 @@
+name,location_type,district,area,address,routing_number,service_hours,is_sample
+Local Office,branch,Dhaka,Motijheel,"35-44 Motijheel Commercial Area, Dhaka 1000",,,0
+Wage Earner'S Corporate Branch,branch,Dhaka,Dilkusha,"62 Dilkusha C/A, Dhaka-1000",,,0
+Shahid Abrar Fahad Avenue Corporate Branch,branch,Dhaka,Motijheel,"Shahid Abrar Fahad Avenue, Dhaka",,,0
+Dhaka Cantt. Corporate Branch,branch,Dhaka,Cantonment,"Cantonment, Dhaka",,,0
+Gulshan Corporate Branch,branch,Dhaka,Gulshan,"48 Gulshan, Dhaka 1212",,,0
+Uttara Model Town Corp. Branch,branch,Dhaka,Uttara,"Road No. 7, Sector 4, Uttara Model Town, Dhaka",,,0
+Hazrat Shahjalal Intl Airport Corp. Branch,branch,Dhaka,Airport,"Concourse Hall, Ground Floor, Hazrat Shahjalal Intl Airport, Dhaka",,,0
+Bogura Corporate Branch,branch,Bogura,Bogura Sadar,"Bogra Sadar, Bogura",,,0
+Agrabad Corporate Branch,branch,Chattogram,Agrabad,"Agrabad, Chattogram, Bangladesh",,,0
+Railway Building Branch,branch,Chattogram,Railway Building,"Railway Building, Chattogram",,,0
+Wage Earner'S Corp. Branch Chattogram,branch,Chattogram,Dhaniala Para,"H M Rahman Plaza, 1154 D.T. Road, Dhaniala Para, Chattogram",,,0
+Teknaf Branch,branch,Coxs Bazar,Teknaf Sadar,"Sea Coral Resort, 1st Floor, Holding-216, Ward-08, Teknaf Sadar, Cox's Bazar",,,0
+Bahaddarhat Branch,branch,Chattogram,Bahaddarhat,"Bahaddarhat, Chandgaon, Chattogram",,,0
+Laldighi Corp. Branch,branch,Chattogram,Anderkilla,"Holding No-317/315/368, Moholla-Anderkilla, Ward No-32, Chattogram",,,0
+Khatunganj Branch,branch,Chattogram,Khatunganj,"Holding No: 59/73, Pathorghata, Khatungonj Road, Kotowali, Chattogram",,,0
+Cumilla Corporate Branch,branch,Cumilla,Monohorpur,"Monohorpur, Cumilla Sadar, Cumilla",,,0
+Brahmanbaria Corp. Branch,branch,Brahmanbaria,Sadar,"344 Court Road, Brahmanbaria",,,0
+Dilkusha Corporate Branch,branch,Dhaka,Dilkusha,"Dilkusha, Dhaka",,,0
+Foreign Exchange Corp. Branch,branch,Dhaka,Motijheel,"11/2 Toyenbee Circular Road, Motijheel C/A, Dhaka-1000",,,0
+Shilpa Bhaban Corporate Branch,branch,Dhaka,Motijheel,"91 Motijheel C/A, Dhaka",,,0
+B. Wapda Corporate Branch,branch,Dhaka,Motijheel,"B-Wapda Bhaban, Holding No-12, Motijheel B/A, Dhaka",,,0
+Green Road Branch,branch,Dhaka,Green Road,"167 Green Road, Dhaka",,,0
+Dinajpur Corporate Branch,branch,Dinajpur,Dinajpur Sadar,"Dinajpur Sadar, Dinajpur",,,0
+Panchagarh Branch,branch,Panchagarh,Sadar,"Masjidpara, Tetulia Road, Panchagarh",,,0
+Jashore Corporate Branch,branch,Jashore,Jashore Sadar,"Jessore Sadar, Jashore",,,0
+Daulatpur Corp. Branch,branch,Khulna,Daulatpur,"Daulatpur, Khulna",,,0
+Khulna Corporate Branch,branch,Khulna,Khulna Sadar,"Khulna Sadar, Khulna",,,0
+Satkhira Corp. Branch,branch,Satkhira,Satkhira Sadar,"Sadar Thana Road, Satkhira Sadar",,,0
+Kushtia Corp. Branch,branch,Kushtia,Sadar,Kushtia,,,0
+Mymensingh Corp. Branch,branch,Mymensingh,Kotwali,"Kotwali, Mymensingh",,,0
+Foreign Exchange Branch Narayanganj,branch,Narayanganj,Sadar,"6 Sanatan Pal Lane, Narayanganj",,,0
+Narayanganj Corp. Branch,branch,Narayanganj,Chashara,"Chashara, Narayanganj",,,0
+Sirajganj Corp. Branch,branch,Sirajganj,Sirajganj Sadar,"Bahirgola, Sirajgonj Sadar, Sirajganj",,,0
+Payra Bandar Branch,branch,Patuakhali,Kalapara,"Multipurpose Building, 1st Floor, Payra Port, Kalapara, Patuakhali",,,0
+Hotel Intercontinental Corp. Branch,branch,Dhaka,Minto Road,"Hotel InterContinental (Sheraton), Minto Road, Dhaka",,,0
+Ramna Corporate Branch,branch,Dhaka,Ramna,"Ramna, Dhaka 1000",,,0
+Rajshahi Corporate Branch,branch,Rajshahi,Boalia,"Alupatty Ghoramara-611, Boalia, Rajshahi",,,0
+Chapainawabganj Branch,branch,Chapainawabganj,Sadar,"Kanthal Bagicha, Chapainawabganj",,,0
+Rangpur Corp. Branch,branch,Rangpur,Station Road,"Station Road, Rangpur",,,0
+Lalmonirhat Branch,branch,Lalmonirhat,Sadar,"Sornikerpotti, Lalmonirhat",,,0
+Chawk Bazar Corp. Branch,branch,Dhaka,Chawkbazar,"41 Imamganj, Chawkbazar, Dhaka-1211",,,0
+Sadarghat Corporate Branch,branch,Dhaka,Sadarghat,"1 Johnson Road, Liakat Avenue, Sadarghat, Sutrapur, Dhaka",,,0
+Dargagate Corporate Branch,branch,Sylhet,Ambhorkana,"1st Floor, Laise Super Market, Ambhorkana, Sadar, Sylhet",,,0
+Sylhet Corporate Branch,branch,Sylhet,Zindabazar,"Zindabazar, Sylhet",,,0
+Habiganj Branch,branch,Habiganj,Sadar,"Thana Road, Habiganj",,,0
+Foreign Exchange Branch Moulvibazar,branch,Moulvibazar,Moulvibazar Sadar,"Berir Par, Moulvibazar Sadar, Moulvibazar",,,0
+Chhatak Branch,branch,Sunamganj,Chhatak,"Tahir Plaza, Chhatak, Sunamganj",,,0
+Sunamganj Corp. Branch,branch,Sunamganj,Sadar,"DS Road, Sunamganj",,,0
+Barguna Court Building Branch ATM,atm,Barguna,Barishal,"Barguna Court Building Branch, Barguna",,,0
+Barishal Corporate Branch ATM Booth,atm,Barishal,Barishal,"Barishal Corporate Branch, Barishal",,,0
+DC Office Barishal ATM Booth,atm,Barishal,Barishal,"DC Office / Barishal Corporate Branch, Barishal",,,0
+Bhola Branch ATM,atm,Bhola,Barishal,"Bhola Branch, Bhola",,,0
+Patuakhali Br GRG ATM,atm,Patuakhali,Barishal,"Patuakhali Branch, Patuakhali",,,0
+Pirojpur Branch GRG ATM,atm,Pirojpur,Barishal,"Pirojpur Branch, Pirojpur",,,0
+Agrabad Corporate Branch NCR ATM,atm,Chattogram,Agrabad,"Agrabad Corporate Branch, Chattogram",,,0
+CUET Branch ATM,atm,Chattogram,Raozan,"CUET Branch, Chattogram",,,0
+Bahaddarhat Branch ATM,atm,Chattogram,Bahaddarhat,"Bahaddarhat Branch, Chattogram",,,0
+Laldighi GRG ATM,atm,Chattogram,Anderkilla,"Laldighi Corporate Branch, Chattogram",,,0
+Bandarban Branch ATM,atm,Bandarban,Sadar,Bandarban Sadar Branch,,,0
+Cox's Bazar Br GRG ATM,atm,Cox'S Bazar,Sadar,Cox's Bazar Branch,,,0
+Cumilla Corporate NCR ATM,atm,Cumilla,Sadar,"Cumilla Corporate Branch, Cumilla",,,0
+Brahmanbaria Branch NCR ATM,atm,Brahmanbaria,Sadar,Brahmanbaria Corporate Branch,,,0
+Feni Br GRG ATM,atm,Feni,Sadar,"Feni Branch, Feni",,,0
+Noakhali Branch GRG ATM,atm,Noakhali,Sadar,Noakhali Corporate Branch,,,0
+Local Office Branch NCR ATM,atm,Dhaka,Motijheel,"Local Office, Motijheel, Dhaka",,,0
+Mukarram Bhaban Gate DU ATM,atm,Dhaka,Shahbagh,"Dhaka University Corporate Branch, Dhaka",,,0
+BPO Shantinagar Branch ATM,atm,Dhaka,Shantinagar,"Malibagh / Shantinagar, Dhaka",,,0
+Lalmatia Branch ATM,atm,Dhaka,Lalmatia,"Lalmatia Branch, Dhaka",,,0
+Ramna Corporate Branch NCR ATM,atm,Dhaka,Ramna,"Ramna Corporate Branch, Dhaka",,,0
+BUET Branch NCR ATM,atm,Dhaka,Palashi,"BUET Branch, Dhaka",,,0
+Dhaka Cantt. Corp. Branch NCR ATM,atm,Dhaka,Cantonment,"Dhaka Cantt. Corp. Branch, Dhaka",,,0
+Sadarghat Corporate Branch ATM,atm,Dhaka,Sadarghat,"Sadarghat Corporate Branch, Dhaka",,,0
+New Market NCR ATM,atm,Dhaka,New Market,"New Market Branch, Dhaka",,,0
+BPO Wari NCR ATM,atm,Dhaka,Wari,"Wari Branch, Dhaka",,,0
+BPO Mohammadpur Bazar NCR ATM,atm,Dhaka,Mohammadpur,"Mohammadpur Bazar Branch, Dhaka",,,0
+Dhanmondi Corp Branch NCR ATM,atm,Dhaka,Dhanmondi,"Dhanmondi Corp Branch, Dhaka",,,0
+Savar Branch NCR-NW ATM,atm,Dhaka,Savar,"Savar, Dhaka",,,0
+Mirpur Section-1 NCR ATM,atm,Dhaka,Mirpur,"Mirpur Section-1, Dhaka",,,0
+Hazrat Shahjalal Intl Airport ATM,atm,Dhaka,Airport,"Hazrat Shahjalal Intl Airport, Dhaka",,,0
+Jatio Sangsad NCR-NW ATM,atm,Dhaka,Sher-e-Bangla Nagar,"Jatio Sangsad Bhaban Branch, Dhaka",,,0
+Dilkusha Corp Br GRG ATM,atm,Dhaka,Dilkusha,"Dilkusha Corp Branch, Dhaka",,,0
+Shilpabhaban Corp GRG ATM,atm,Dhaka,Motijheel,"Shilpabhaban Corp Branch, Dhaka",,,0
+Supreme Court Br GRG ATM,atm,Dhaka,Shahbagh,"Supreme Court Branch, Dhaka",,,0
+Mohakhali Br GRG ATM,atm,Dhaka,Mohakhali,"Mohakhali Branch, Dhaka",,,0
+Tejgaon I/A Br GRG ATM,atm,Dhaka,Tejgaon,"Tejgaon Industrial Area Branch, Dhaka",,,0
+BPO Uttara Model Town GRG ATM,atm,Dhaka,Uttara,"Uttara Model Town Branch, Dhaka",,,0
+Segunbagicha Br GRG ATM,atm,Dhaka,Segunbagicha,"Segunbagicha Branch, Dhaka",,,0
+Faridpur Corporate Branch NCR-NW ATM,atm,Faridpur,Sadar,Faridpur Corporate Branch,,,0
+Gazipur Court Building Branch NCR ATM,atm,Gazipur,Sadar,"Gazipur Court Building Branch, Gazipur",,,0
+National University Br GRG ATM,atm,Gazipur,Board Bazar,"National University Branch, Gazipur",,,0
+Gopalganj Br GRG ATM,atm,Gopalganj,Sadar,Gopalganj Branch,,,0
+Kishoreganj Branch NCR ATM,atm,Kishoreganj,Sadar,Kishoreganj Branch,,,0
+Narayanganj Corp-2 NCR ATM,atm,Narayanganj,Sadar,Narayanganj Corp Branch,,,0
+Narsingdi Br GRG ATM,atm,Narsingdi,Sadar,"Narsingdi Branch, Narsingdi",,,0
+Tangail Corp Br GRG ATM,atm,Tangail,Sadar,Tangail Corp Branch,,,0
+Khulna Corporate NCR-NW ATM,atm,Khulna,Sadar,"Khulna Corporate Branch, Khulna",,,0
+KDA New Market Branch Khulna ATM,atm,Khulna,New Market,"KDA New Market Branch, Khulna",,,0
+Jashore Corporate NCR-NW ATM,atm,Jashore,Sadar,"Jashore Corp Branch, Jashore",,,0
+Kushtia Br GRG ATM,atm,Kushtia,Sadar,Kushtia Branch,,,0
+Satkhira Branch ATM,atm,Satkhira,Sadar,"Satkhira Branch, Satkhira",,,0
+Mymensingh Corp. NCR-NW ATM,atm,Mymensingh,Sadar,Mymensingh Corp. Branch,,,0
+JKKNI University NCR-NW ATM,atm,Mymensingh,Trishal,Jatiya Kabi Kazi Nazrul Islam University Branch,,,0
+Bogura Corporate NCR-NW ATM,atm,Bogura,Sadar,"Bogura Corporate Branch, Bogura",,,0
+Rajshahi Corporate Branch NCR ATM,atm,Rajshahi,Sadar,"Rajshahi Corporate Branch, Rajshahi",,,0
+Pabna Br GRG ATM,atm,Pabna,Sadar,"Pabna Branch, Pabna",,,0
+Dinajpur Corp NCR-NW ATM,atm,Dinajpur,Sadar,"Dinajpur Corporate Branch, Dinajpur",,,0
+Rangpur Corp-2 NCR ATM,atm,Rangpur,Sadar,"Rangpur Corporate Branch, Rangpur",,,0
+Sylhet Corporate Branch ATM Booth,atm,Sylhet,Sadar,"Sylhet Corporate Branch, Sylhet",,,0
+Dargagate Br ATM Amborkhana,atm,Sylhet,Ambhorkana,"Dargagate Branch, Sylhet",,,0
+SUST NCR-NW ATM,atm,Sylhet,Akhalia,"SUST Branch, Sylhet",,,0
+Sunamganj Branch GRG ATM,atm,Sunamganj,Sadar,"Sunamganj Branch, Sunamganj",,,0
+Moulvibazar Sylhet ATM,atm,Moulvibazar,Sadar,Moulvibazar Branch,,,0

@@ -1,0 +1,21 @@
+# Python virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables & secrets
+.env
+
+# Generated local storage & intermediate data
+storage/chroma/*
+!storage/chroma/.gitkeep
+storage/locations.db
+data/processed/*.jsonl
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.pytest_cache/

@@ -1,0 +1,14 @@
+﻿source_id,category,source_title,source_url,date_collected,approval_status,notes
+SRC001,Branch,Citizen Charter Branch List,https://www.sonalibank.com.bd/citizens_charter_br.php,2026-12-11,Approved - Public,Export to data/locations/branches_atms.csv for SQLite
+SRC002,Branch,Authorised Dealer (AD) Branches List,https://www.sonalibank.com.bd/ad_branch.php,2026-12-11,Approved - Public,Verified as on 09-12-2026
+SRC003,ATM,Official ATM Location List,https://www.sonalibank.com.bd/atm_location.php,2026-12-11,Approved - Public,Export to data/locations/branches_atms.csv for SQLite
+SRC004,Deposit,Deposit Accounts & RD Schemes,https://www.sonalibank.com.bd/deposit-scheme/deposit-rd-accounts.php,2026-12-11,Approved - Public,Save English page as PDF to data/sources/deposit_schemes.pdf
+SRC005,Deposit,Interest Rates Circular (Aug 2025),https://www.sonalibank.com.bd/PDF_file/intt_rates.pdf,2026-12-11,Approved - Public,Bangla PDF; verify extraction quality
+SRC006,Deposit,Schedule of Bank Charges,https://www.sonalibank.com.bd/PDF_file/schedule_of_charges/schedule_of_charges.pdf,2026-12-11,Approved - Public,Bangla PDF; official fee schedule
+SRC007,Loan,Declared Lending Interest Rate (2026),https://www.sonalibank.com.bd/interest_rate/2026/interest-rate-01-12-2026.pdf,2026-12-11,Approved - Public,Current 2026 English PDF
+SRC008,Loan,SME Loan Product Information,https://www.sonalibank.com.bd/loan-and-advances/sme-loan.php,2026-12-11,Approved - Public,Save English page as PDF to data/sources/loan_sme.pdf
+SRC009,Loan,SME Rules & Regulations,https://www.sonalibank.com.bd/PDF_file/sme_rules_regularions.pdf,2026-12-11,Approved - Public,Bangla PDF
+SRC010,Loan,Micro Credit Division Overview,https://www.sonalibank.com.bd/PDF_file/micro-credit.pdf,2026-12-11,Approved - Public,Older reference (data up to 2019)
+SRC011,Services,Sonali e-Wallet User Manual v1.0,https://www.sonalibank.com.bd/PDF_file/Sonali_e-Wallet_User_Manual_1.0_final.pdf,2026-12-11,Approved - Public,English PDF
+SRC012,Services,Sonali e-Wallet Terms & Conditions,https://www.sonalibank.com.bd/ewallet/Terms_Conditions.html,2026-12-11,Approved - Public,Save English page as PDF to data/sources/services_ewallet_terms.pdf
+SRC013,Services,Sonali eSheba Official Information,https://www.sonalibank.com.bd/SonalieSheba.php,2026-12-11,Approved - Public,Save page as PDF to data/sources/services_esheba.pdf
