@@ -1,4 +1,4 @@
-"""Streamlit UI v5: Inline attach bar, Gemini-style sidebar notebooks, streaming, Bangla/English, feedback & table view."""
+"""Streamlit UI v5.1: Realistic Sonali Bank PLC (Blue & Gold) theme + inline attach, notebooks, streaming & feedback."""
 
 from pathlib import Path
 import streamlit as st
@@ -25,6 +25,118 @@ st.set_page_config(
     page_title="Sonali Smart Finance Assistant",
     page_icon="🏦",
     layout="centered",
+)
+
+# Realistic Sonali Bank PLC (Royal Blue & Heritage Gold) Banking Theme CSS
+st.markdown(
+    """
+    <style>
+    /* Brand Header Banner */
+    .sonali-hero {
+        background: linear-gradient(135deg, #00234E 0%, #00438F 70%, #0055B3 100%);
+        border-bottom: 4px solid #D4AF37;
+        border-radius: 14px;
+        padding: 1.25rem 1.5rem;
+        margin-bottom: 0.9rem;
+        box-shadow: 0 6px 18px rgba(0, 35, 78, 0.14);
+        color: #FFFFFF;
+    }
+    .sonali-hero-badge {
+        display: inline-block;
+        background: rgba(212, 175, 55, 0.18);
+        color: #F7D463;
+        border: 1px solid rgba(212, 175, 55, 0.55);
+        border-radius: 999px;
+        padding: 0.18rem 0.7rem;
+        font-size: 0.75rem;
+        font-weight: 600;
+        letter-spacing: 0.4px;
+        margin-bottom: 0.45rem;
+    }
+    .sonali-hero h1 {
+        margin: 0;
+        font-size: 1.65rem;
+        font-weight: 700;
+        color: #FFFFFF;
+        line-height: 1.25;
+    }
+    .sonali-hero p {
+        margin: 0.35rem 0 0 0;
+        font-size: 0.92rem;
+        color: #DCE8F8;
+    }
+
+    /* Banking Disclaimer Bar */
+    .sonali-notice {
+        background: #FFFDF5;
+        border: 1px solid #E7D28B;
+        border-left: 4px solid #D4AF37;
+        border-radius: 10px;
+        padding: 0.75rem 1rem;
+        font-size: 0.85rem;
+        color: #3A2E0B;
+        margin-bottom: 1.1rem;
+    }
+
+    /* Sidebar Brand Card */
+    .sidebar-brand {
+        background: linear-gradient(135deg, #00234E, #003D82);
+        border-bottom: 3px solid #D4AF37;
+        border-radius: 10px;
+        padding: 0.75rem 0.9rem;
+        margin-bottom: 0.85rem;
+        color: #FFFFFF;
+    }
+    .sidebar-brand-title {
+        font-weight: 700;
+        font-size: 0.98rem;
+        color: #FFFFFF;
+        margin: 0;
+    }
+    .sidebar-brand-sub {
+        font-size: 0.76rem;
+        color: #F4CE5C;
+        margin: 0.1rem 0 0 0;
+    }
+
+    /* Chat Message Cards */
+    [data-testid="stChatMessage"] {
+        background-color: #FFFFFF;
+        border: 1px solid #DCE5F2;
+        border-radius: 12px;
+        padding: 0.85rem 1rem;
+        margin-bottom: 0.65rem;
+        box-shadow: 0 2px 6px rgba(0, 35, 78, 0.04);
+    }
+
+    /* Buttons */
+    .stButton > button[kind="primary"] {
+        background: linear-gradient(135deg, #003366, #004A99);
+        border: 1px solid #D4AF37;
+        color: #FFFFFF;
+        font-weight: 600;
+        border-radius: 8px;
+    }
+    .stButton > button[kind="primary"]:hover {
+        background: linear-gradient(135deg, #00264D, #003D82);
+        border-color: #F4C430;
+        color: #FFFFFF;
+    }
+    .stButton > button[kind="secondary"] {
+        background-color: #FFFFFF;
+        border: 1px solid #CBD8EA;
+        color: #0F2747;
+        border-radius: 8px;
+        font-size: 0.86rem;
+    }
+    .stButton > button[kind="secondary"]:hover {
+        border-color: #D4AF37;
+        background-color: #FFFBF0;
+        color: #002D62;
+    }
+    </style>
+    """,
+    unsafe_allow_html=True,
 )
 
 
@@ -64,22 +176,39 @@ elif not any(nb["id"] == st.session_state["active_notebook_id"] for nb in notebo
 
 active_nb_id = st.session_state["active_notebook_id"]
 
-st.title("🏦 Sonali Smart Finance Assistant")
-st.subheader("AI Banking Information Chatbot (Prototype)")
-st.info(
-    "Prototype Notice: This assistant provides general banking information from approved "
-    "Sonali Bank PLC documents and structured location data. It is not an official banking "
-    "channel and cannot access personal accounts or approve loans."
+st.markdown(
+    """
+    <div class="sonali-hero">
+        <div class="sonali-hero-badge">SONALI BANK PLC • SMART FINANCE ASSISTANT</div>
+        <h1>🏦 Sonali Smart Finance Assistant</h1>
+        <p>Deposits • Loans • e-Sheba &amp; e-Wallet • Branch &amp; ATM Finder</p>
+    </div>
+    <div class="sonali-notice">
+        <strong>Prototype Notice:</strong> Provides general banking information from approved Sonali Bank PLC
+        documents and verified location records. Cannot access personal accounts or approve loans.
+    </div>
+    """,
+    unsafe_allow_html=True,
 )
 
 with st.sidebar:
+    st.markdown(
+        """
+        <div class="sidebar-brand">
+            <p class="sidebar-brand-title">🏦 Sonali Smart Finance</p>
+            <p class="sidebar-brand-sub">Digital Banking Assistant</p>
+        </div>
+        """,
+        unsafe_allow_html=True,
+    )
+
     if st.button("➕ New Chat", use_container_width=True, type="primary"):
         new_id = create_notebook("New Chat")
         st.session_state["active_notebook_id"] = new_id
         st.rerun()
 
     st.divider()
-    st.header("📓 Notebooks")
+    st.markdown("**📓 Notebooks**")
     for nb in notebooks:
         is_active = nb["id"] == active_nb_id
         c_open, c_del = st.columns([5, 1])
@@ -101,7 +230,7 @@ with st.sidebar:
                 st.rerun()
 
     st.divider()
-    st.header("System Status")
+    st.markdown("**⚙️ System Status**")
     llm_ok, llm_msg = check_ollama_health()
     st.write(f"{'🟢' if llm_ok else '🔴'} **LLM:** {llm_msg}")
     kb_count = collection_count()
@@ -114,7 +243,7 @@ with st.sidebar:
         st.write(f"👍 **Feedback:** {fb['up']} helpful / {fb['down']} needs work")
 
     st.divider()
-    st.header("Example Questions")
+    st.markdown("**💡 Quick Questions**")
     examples = [
         "What documents are needed to open a savings account?",
         "What documents are required for a personal loan?",
