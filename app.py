@@ -1,4 +1,4 @@
-"""Streamlit UI v5.1: Realistic Sonali Bank PLC (Blue & Gold) theme + inline attach, notebooks, streaming & feedback."""
+"""Streamlit UI v5.2: Adaptive Sonali Bank PLC (Blue & Gold) theme supporting both Light & Dark mode + inline attach, notebooks, streaming & feedback."""
 
 from pathlib import Path
 import streamlit as st
@@ -27,7 +27,7 @@ st.set_page_config(
     layout="centered",
 )
 
-# Realistic Sonali Bank PLC (Royal Blue & Heritage Gold) Banking Theme CSS
+# Adaptive Sonali Bank PLC (Royal Blue & Heritage Gold) CSS — works in both Light & Dark themes
 st.markdown(
     """
     <style>
@@ -38,7 +38,7 @@ st.markdown(
         border-radius: 14px;
         padding: 1.25rem 1.5rem;
         margin-bottom: 0.9rem;
-        box-shadow: 0 6px 18px rgba(0, 35, 78, 0.14);
+        box-shadow: 0 6px 18px rgba(0, 35, 78, 0.18);
         color: #FFFFFF;
     }
     .sonali-hero-badge {
@@ -66,15 +66,15 @@ st.markdown(
         color: #DCE8F8;
     }
 
-    /* Banking Disclaimer Bar */
+    /* Banking Disclaimer Bar (adaptive to Light & Dark) */
     .sonali-notice {
-        background: #FFFDF5;
-        border: 1px solid #E7D28B;
+        background: rgba(212, 175, 55, 0.10);
+        border: 1px solid rgba(212, 175, 55, 0.45);
         border-left: 4px solid #D4AF37;
         border-radius: 10px;
         padding: 0.75rem 1rem;
         font-size: 0.85rem;
-        color: #3A2E0B;
+        color: var(--text-color);
         margin-bottom: 1.1rem;
     }
 
@@ -99,14 +99,13 @@ st.markdown(
         margin: 0.1rem 0 0 0;
     }
 
-    /* Chat Message Cards */
+    /* Chat Message Cards (adaptive to Light & Dark) */
     [data-testid="stChatMessage"] {
-        background-color: #FFFFFF;
-        border: 1px solid #DCE5F2;
+        background-color: var(--secondary-background-color);
+        border: 1px solid rgba(212, 175, 55, 0.25);
         border-radius: 12px;
         padding: 0.85rem 1rem;
         margin-bottom: 0.65rem;
-        box-shadow: 0 2px 6px rgba(0, 35, 78, 0.04);
     }
 
     /* Buttons */
@@ -123,16 +122,12 @@ st.markdown(
         color: #FFFFFF;
     }
     .stButton > button[kind="secondary"] {
-        background-color: #FFFFFF;
-        border: 1px solid #CBD8EA;
-        color: #0F2747;
+        border: 1px solid rgba(0, 67, 143, 0.35);
         border-radius: 8px;
         font-size: 0.86rem;
     }
     .stButton > button[kind="secondary"]:hover {
         border-color: #D4AF37;
-        background-color: #FFFBF0;
-        color: #002D62;
     }
     </style>
     """,
