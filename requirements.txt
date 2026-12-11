@@ -1,4 +1,4 @@
-streamlit>=1.38.0
+streamlit>=1.43.0
 pypdf>=4.3.0
 chromadb>=0.5.5
 ollama>=0.3.3

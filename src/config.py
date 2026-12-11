@@ -34,6 +34,7 @@ STORAGE_DIR = ROOT_DIR / "storage"
 CHROMA_DIR = Path(_get_setting("CHROMA_DIR", str(STORAGE_DIR / "chroma")))
 SQLITE_DB_PATH = Path(_get_setting("SQLITE_DB_PATH", str(STORAGE_DIR / "locations.db")))
 CACHE_DB_PATH = Path(_get_setting("CACHE_DB_PATH", str(STORAGE_DIR / "cache.db")))
+CHATS_DB_PATH = Path(_get_setting("CHATS_DB_PATH", str(STORAGE_DIR / "chats.db")))
 
 CHUNKS_FILE = PROCESSED_DIR / "chunks.jsonl"
 CHROMA_COLLECTION_NAME = _get_setting("CHROMA_COLLECTION_NAME", "sonali_bank_docs")
@@ -49,6 +50,7 @@ OLLAMA_BASE_URL = _get_setting("OLLAMA_BASE_URL", "http://localhost:11434").rstr
 # Cloud LLM settings (for fast live deployment)
 GROQ_API_KEY = _get_setting("GROQ_API_KEY", "")
 GROQ_MODEL = _get_setting("GROQ_MODEL", "openai/gpt-oss-20b")
+GROQ_VISION_MODEL = _get_setting("GROQ_VISION_MODEL", "meta-llama/llama-4-scout-17b-16e-instruct")
 GEMINI_API_KEY = _get_setting("GEMINI_API_KEY", "")
 GEMINI_MODEL = _get_setting("GEMINI_MODEL", "gemini-2.5-flash")
 

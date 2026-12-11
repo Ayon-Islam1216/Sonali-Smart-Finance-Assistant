@@ -1,4 +1,4 @@
-"""LLM integration supporting local Ollama (with streaming) and fast cloud APIs (Groq/Gemini)."""
+"""LLM integration supporting local Ollama and fast cloud APIs (Groq/Gemini) with true streaming."""
 
 import json
 import urllib.error
@@ -21,7 +21,8 @@ Follow these rules strictly:
 2. Do NOT invent or guess interest rates, fees, eligibility rules, required documents, branch hours, or contact numbers.
 3. If the Context covers only part of the question (e.g., e-Wallet but not e-Sheba), answer the covered part clearly first using the Context, then note which part is missing and recommend contacting an official Sonali Bank PLC branch or website.
 4. Never promise loan approval, make financial decisions, or claim to access personal customer accounts.
-5. Keep your answer clear, concise, and cite the source document name(s) when relevant."""
+5. Keep your answer clear, concise, and cite the source document name(s) when relevant.
+6. Reply in the same language as the user's question (English or Bangla / বাংলা), using only the verified facts from the Context."""
 
 
 def check_ollama_health(model: str = OLLAMA_MODEL, base_url: str = OLLAMA_BASE_URL) -> Tuple[bool, str]:
@@ -137,12 +138,66 @@ def stream_grounded_answer(
     model: str = OLLAMA_MODEL,
     base_url: str = OLLAMA_BASE_URL,
 ) -> Iterator[str]:
-    """Stream tokens live for Ollama (or yield full response for cloud providers)."""
-    if LLM_PROVIDER in {"groq", "gemini"}:
-        yield generate_grounded_answer(question, context_chunks, chat_history, model, base_url)
+    """Stream tokens live for Groq, Gemini, and Ollama."""
+    messages = _build_messages(question, context_chunks, chat_history)
+
+    if LLM_PROVIDER == "groq":
+        payload = json.dumps(
+            {"model": GROQ_MODEL, "messages": messages, "temperature": 0.2, "max_tokens": 512, "stream": True}
+        ).encode("utf-8")
+        req = urllib.request.Request(
+            "https://api.groq.com/openai/v1/chat/completions",
+            data=payload,
+            headers={
+                "Content-Type": "application/json",
+                "Authorization": f"Bearer {GROQ_API_KEY}",
+                "User-Agent": "SonaliSmartFinanceAssistant/1.0",
+            },
+            method="POST",
+        )
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            for raw_line in resp:
+                line = raw_line.decode("utf-8", errors="ignore").strip()
+                if not line.startswith("data:"):
+                    continue
+                data_str = line[5:].strip()
+                if data_str == "[DONE]":
+                    break
+                try:
+                    chunk = json.loads(data_str)
+                    delta = chunk["choices"][0].get("delta", {}).get("content", "")
+                    if delta:
+                        yield delta
+                except Exception:
+                    continue
         return
 
-    messages = _build_messages(question, context_chunks, chat_history)
+    if LLM_PROVIDER == "gemini":
+        prompt_text = "\n\n".join(f"{m['role'].upper()}: {m['content']}" for m in messages)
+        payload = json.dumps({"contents": [{"parts": [{"text": prompt_text}]}]}).encode("utf-8")
+        url = (
+            f"https://generativelanguage.googleapis.com/v1beta/models/"
+            f"{GEMINI_MODEL}:streamGenerateContent?alt=sse&key={GEMINI_API_KEY}"
+        )
+        req = urllib.request.Request(
+            url, data=payload, headers={"Content-Type": "application/json"}, method="POST"
+        )
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            for raw_line in resp:
+                line = raw_line.decode("utf-8", errors="ignore").strip()
+                if not line.startswith("data:"):
+                    continue
+                data_str = line[5:].strip()
+                try:
+                    chunk = json.loads(data_str)
+                    parts = chunk.get("candidates", [{}])[0].get("content", {}).get("parts", [])
+                    for p in parts:
+                        if p.get("text"):
+                            yield p["text"]
+                except Exception:
+                    continue
+        return
+
     payload = json.dumps(
         {
             "model": model,
@@ -166,3 +221,5 @@ def stream_grounded_answer(
             token = chunk.get("message", {}).get("content", "")
             if token:
                 yield token
+            if chunk.get("done"):
+                break

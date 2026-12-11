@@ -12,6 +12,7 @@ __pycache__/
 storage/chroma/*
 !storage/chroma/.gitkeep
 storage/locations.db
+storage/chats.db
 data/processed/*.jsonl
 
 # OS / IDE files

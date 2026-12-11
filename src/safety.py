@@ -1,4 +1,4 @@
-"""Phase 6: Scope guardrails, input validation, small-talk, and intent routing."""
+"""Phase 6: Scope guardrails, input validation, bilingual small-talk, and intent routing."""
 
 import re
 from typing import Optional, Tuple
@@ -23,6 +23,10 @@ LOCATION_KEYWORDS = [
     "routing number",
     "where is",
     "near ",
+    "শাখা",
+    "এটিএম",
+    "ঠিকানা",
+    "লোকেশন",
 ]
 
 BANKING_TERMS = {
@@ -31,6 +35,8 @@ BANKING_TERMS = {
     "atm", "atms", "interest", "rate", "rates", "document", "documents",
     "routing", "fee", "fees", "charge", "charges", "eligible", "eligibility",
     "micro", "credit", "nrb", "probashi", "school",
+    "লোন", "ঋণ", "একাউন্ট", "অ্যাকাউন্ট", "সেভিংস", "ডিপোজিট", "শাখা",
+    "এটিএম", "সুদ", "চার্জ", "কাগজপত্র", "ইসেবা", "ইওয়ালেট",
 }
 
 GREETING_PATTERNS = [
@@ -47,6 +53,10 @@ PRAISE_THANKS_PATTERNS = [
 GOODBYE_PATTERNS = [
     r"\b(bye+|goodbye|good\s*bye|see\s+you|see\s+ya|cya|take\s+care|allah\s+hafez|khoda\s+hafez)\b",
 ]
+
+BANGLA_GREETINGS = ("হ্যালো", "হাই", "সালাম", "আসসালামু", "কেমন আছেন", "শুভ সকাল", "শুভ সন্ধ্যা")
+BANGLA_THANKS = ("ধন্যবাদ", "থ্যাংকস", "দারুণ", "অসাধারণ", "ভালো হয়েছে", "সাবাশ")
+BANGLA_GOODBYES = ("বিদায়", "বাই", "আল্লাহ হাফেজ", "খোদা হাফেজ")
 
 
 def validate_input(query: str) -> Tuple[bool, Optional[str]]:
@@ -73,7 +83,23 @@ def check_out_of_scope(query: str) -> Optional[str]:
 
 
 def match_small_talk(query: str) -> Optional[str]:
-    """Handle greetings, thanks/praise, and goodbyes without triggering RAG fallback."""
+    """Handle English & Bangla greetings, thanks/praise, and goodbyes without RAG fallback."""
+    raw = query.strip()
+    if not raw:
+        return None
+
+    # Check Bangla small talk first
+    if len(raw.split()) <= 6 and not any(term in raw for term in BANKING_TERMS):
+        if any(g in raw for g in BANGLA_GOODBYES):
+            return "বিদায়! 👋 ভালো থাকবেন। সোনালী ব্যাংক পিএলসি-র যেকোনো তথ্য জানতে আবার আসবেন।"
+        if any(t in raw for t in BANGLA_THANKS):
+            return "আপনাকেও ধন্যবাদ! 😊 সোনালী ব্যাংকের সেবা, লোন, ডিপোজিট বা শাখার ঠিকানা সম্পর্কে আরও কিছু জানতে চাইলে জিজ্ঞাসা করুন।"
+        if any(g in raw for g in BANGLA_GREETINGS):
+            return (
+                "হ্যালো! 👋 আমি **Sonali Smart Finance Assistant** (প্রোটোটাইপ)। "
+                "সোনালী ব্যাংক পিএলসি-র **ডিপোজিট**, **লোন**, **e-Sheba / e-Wallet**, এবং **শাখা ও এটিএম** সম্পর্কে জানতে আমাকে প্রশ্ন করতে পারেন।"
+            )
+
     cleaned = re.sub(r"[^\w\s]", "", query.lower()).strip()
     if not cleaned:
         return None

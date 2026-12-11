@@ -1,13 +1,23 @@
-"""Streamlit UI with auto-bootstrap for live cloud deployment, streaming, cache, and uploads."""
+"""Streamlit UI v5: Inline attach bar, Gemini-style sidebar notebooks, streaming, Bangla/English, feedback & table view."""
 
 from pathlib import Path
 import streamlit as st
 
-from src.cache import cache_count, clear_cache
-from src.chatbot import answer_question
-from src.config import GEMINI_MODEL, GROQ_MODEL, LLM_PROVIDER, LOCATIONS_DATA_DIR, OLLAMA_MODEL
+from src.cache import cache_count, clear_cache, save_cached_response
+from src.chatbot import prepare_turn, suggest_followups
+from src.chats import (
+    append_message,
+    clear_notebook_messages,
+    create_notebook,
+    delete_notebook,
+    feedback_summary,
+    get_notebook_messages,
+    list_notebooks,
+    set_message_feedback,
+)
+from src.config import LOCATIONS_DATA_DIR
 from src.ingestion import run_ingestion
-from src.llm import check_ollama_health
+from src.llm import check_ollama_health, stream_grounded_answer
 from src.locations import import_locations_csv, locations_count
 from src.retrieval import build_vector_store, collection_count
 
@@ -40,6 +50,20 @@ def bootstrap_databases():
 
 bootstrap_databases()
 
+# Initialize active notebook in session_state
+notebooks = list_notebooks(limit=20)
+if "active_notebook_id" not in st.session_state:
+    if notebooks:
+        st.session_state["active_notebook_id"] = notebooks[0]["id"]
+    else:
+        st.session_state["active_notebook_id"] = create_notebook("New Chat")
+        notebooks = list_notebooks(limit=20)
+elif not any(nb["id"] == st.session_state["active_notebook_id"] for nb in notebooks):
+    st.session_state["active_notebook_id"] = notebooks[0]["id"] if notebooks else create_notebook("New Chat")
+    notebooks = list_notebooks(limit=20)
+
+active_nb_id = st.session_state["active_notebook_id"]
+
 st.title("🏦 Sonali Smart Finance Assistant")
 st.subheader("AI Banking Information Chatbot (Prototype)")
 st.info(
@@ -48,9 +72,35 @@ st.info(
     "channel and cannot access personal accounts or approve loans."
 )
 
-active_model = GROQ_MODEL if LLM_PROVIDER == "groq" else (GEMINI_MODEL if LLM_PROVIDER == "gemini" else OLLAMA_MODEL)
-
 with st.sidebar:
+    if st.button("➕ New Chat", use_container_width=True, type="primary"):
+        new_id = create_notebook("New Chat")
+        st.session_state["active_notebook_id"] = new_id
+        st.rerun()
+
+    st.divider()
+    st.header("📓 Notebooks")
+    for nb in notebooks:
+        is_active = nb["id"] == active_nb_id
+        c_open, c_del = st.columns([5, 1])
+        label = f"💬 {nb['title']}" if is_active else nb["title"]
+        with c_open:
+            if st.button(
+                label,
+                key=f"nb_open_{nb['id']}",
+                use_container_width=True,
+                type="secondary" if not is_active else "primary",
+            ):
+                st.session_state["active_notebook_id"] = nb["id"]
+                st.rerun()
+        with c_del:
+            if st.button("🗑️", key=f"nb_del_{nb['id']}", help="Delete notebook"):
+                delete_notebook(nb["id"])
+                remaining = list_notebooks(limit=20)
+                st.session_state["active_notebook_id"] = remaining[0]["id"] if remaining else create_notebook("New Chat")
+                st.rerun()
+
+    st.divider()
     st.header("System Status")
     llm_ok, llm_msg = check_ollama_health()
     st.write(f"{'🟢' if llm_ok else '🔴'} **LLM:** {llm_msg}")
@@ -59,26 +109,9 @@ with st.sidebar:
     loc_count = locations_count()
     st.write(f"{'🟢' if loc_count > 0 else '🟡'} **Locations DB:** {loc_count} records")
     st.write(f"⚡ **Cached Replies:** {cache_count()}")
-
-    st.divider()
-    st.header("📎 Upload PDF or Image")
-    uploaded_file = st.file_uploader(
-        "Ask about a bank PDF or screenshot",
-        type=["pdf", "png", "jpg", "jpeg", "webp"],
-        help="Uploaded files are read in this session and combined with Sonali Bank knowledge.",
-    )
-
-    st.divider()
-    st.header("Topic Filter")
-    category_map = {
-        "All Topics": "all",
-        "Deposit Schemes": "deposit",
-        "Loans": "loan",
-        "Banking Services (e-Sheba / e-Wallet)": "services",
-        "Branch & ATM Locations": "locations",
-    }
-    selected_label = st.selectbox("Filter search scope", list(category_map.keys()))
-    category_filter = category_map[selected_label]
+    fb = feedback_summary()
+    if fb["total"] > 0:
+        st.write(f"👍 **Feedback:** {fb['up']} helpful / {fb['down']} needs work")
 
     st.divider()
     st.header("Example Questions")
@@ -96,60 +129,148 @@ with st.sidebar:
     col1, col2 = st.columns(2)
     with col1:
         if st.button("🗑️ Clear Chat", use_container_width=True):
-            st.session_state["messages"] = []
+            clear_notebook_messages(active_nb_id)
             st.rerun()
     with col2:
         if st.button("🧹 Clear Cache", use_container_width=True):
             clear_cache()
             st.rerun()
 
-if "messages" not in st.session_state:
-    st.session_state["messages"] = []
 
-for msg in st.session_state["messages"]:
+def _render_locations_table(locations: list):
+    if not locations:
+        return
+    rows = [
+        {
+            "Name": r.get("name", ""),
+            "Type": "Branch" if r.get("location_type") == "branch" else "ATM",
+            "District": r.get("district", ""),
+            "Address": r.get("address", ""),
+            "Routing": r.get("routing_number", "") or "-",
+        }
+        for r in locations
+    ]
+    st.dataframe(rows, use_container_width=True, hide_index=True)
+
+
+messages = get_notebook_messages(active_nb_id)
+
+for msg in messages:
     with st.chat_message(msg["role"]):
+        if msg.get("attachment_name"):
+            st.caption(f"📎 Attached: `{msg['attachment_name']}`")
         st.markdown(msg["content"])
+        if msg.get("locations"):
+            _render_locations_table(msg["locations"])
         if msg.get("cached"):
             st.caption("⚡ Answered from local cache")
         if msg.get("sources"):
             with st.expander("Sources referenced"):
                 for s in msg["sources"]:
                     st.caption(f"📄 {s['source_file']} — Page {s['page_number']} ({s['category']})")
+        if msg["role"] == "assistant" and msg.get("id"):
+            fb_key = f"fb_{msg['id']}"
+            current_fb = msg.get("feedback")
+            selected = st.feedback("thumbs", key=fb_key)
+            if selected is not None and selected != current_fb:
+                set_message_feedback(msg["id"], int(selected))
 
-prompt = st.chat_input("Ask about deposits, loans, e-Sheba/e-Wallet, branches, or your uploaded file...")
-if not prompt and "pending_prompt" in st.session_state:
+# Show clickable follow-up suggestions after the latest assistant reply
+if messages and messages[-1]["role"] == "assistant":
+    last_user_q = next((m["content"] for m in reversed(messages) if m["role"] == "user"), "")
+    last_intent = "location" if messages[-1].get("locations") else "rag"
+    followups = suggest_followups(last_user_q, last_intent)
+    f_cols = st.columns(len(followups))
+    for idx, fq in enumerate(followups):
+        with f_cols[idx]:
+            if st.button(fq, key=f"followup_{len(messages)}_{idx}", use_container_width=True):
+                st.session_state["pending_prompt"] = fq
+                st.rerun()
+
+# Inline chat bar with built-in attach button
+submission = st.chat_input(
+    "Ask about deposits, loans, e-Sheba/e-Wallet, branches, or attach a PDF/image...",
+    accept_file=True,
+    file_type=["pdf", "png", "jpg", "jpeg", "webp"],
+)
+
+prompt = None
+uploaded_bytes = None
+uploaded_name = None
+
+if submission:
+    prompt = (submission.text or "").strip()
+    if submission.files:
+        f = submission.files[0]
+        uploaded_bytes = f.getvalue()
+        uploaded_name = f.name
+        if not prompt:
+            prompt = "Summarize this uploaded document or image in the context of Sonali Bank PLC."
+elif "pending_prompt" in st.session_state:
     prompt = st.session_state.pop("pending_prompt")
 
 if prompt:
-    st.session_state["messages"].append({"role": "user", "content": prompt})
+    append_message(active_nb_id, "user", prompt, attachment_name=uploaded_name)
     with st.chat_message("user"):
+        if uploaded_name:
+            st.caption(f"📎 Attached: `{uploaded_name}`")
         st.markdown(prompt)
 
-    file_bytes = uploaded_file.getvalue() if uploaded_file else None
-    file_name = uploaded_file.name if uploaded_file else None
+    history_for_llm = [{"role": m["role"], "content": m["content"]} for m in messages[-4:]]
+    prep = prepare_turn(
+        question=prompt,
+        category_filter=None,
+        uploaded_file_bytes=uploaded_bytes,
+        uploaded_filename=uploaded_name,
+    )
 
     with st.chat_message("assistant"):
-        with st.spinner(f"Searching & thinking ({active_model})..."):
-            result = answer_question(
-                question=prompt,
-                category_filter=category_filter,
-                chat_history=st.session_state["messages"][:-1],
-                uploaded_file_bytes=file_bytes,
-                uploaded_filename=file_name,
+        if prep["mode"] == "final":
+            result = prep["result"]
+            st.markdown(result["answer"])
+            if result.get("locations"):
+                _render_locations_table(result["locations"])
+            if result.get("cached"):
+                st.caption("⚡ Answered from local cache")
+            if result.get("sources"):
+                with st.expander("Sources referenced"):
+                    for s in result["sources"]:
+                        st.caption(f"📄 {s['source_file']} — Page {s['page_number']} ({s['category']})")
+            append_message(
+                active_nb_id,
+                "assistant",
+                result["answer"],
+                sources=result.get("sources"),
+                locations=result.get("locations"),
+                cached=result.get("cached", False),
             )
-        st.markdown(result["answer"])
-        if result.get("cached"):
-            st.caption("⚡ Answered from local cache")
-        if result.get("sources"):
-            with st.expander("Sources referenced"):
-                for s in result["sources"]:
-                    st.caption(f"📄 {s['source_file']} — Page {s['page_number']} ({s['category']})")
+        else:
+            chunks = prep["chunks"]
+            intent = prep["intent"]
+            try:
+                answer = st.write_stream(
+                    stream_grounded_answer(prompt, chunks, chat_history=history_for_llm)
+                )
+                if not answer:
+                    answer = "The model returned an empty response. Please try again."
+                if chunks:
+                    with st.expander("Sources referenced"):
+                        for s in chunks:
+                            st.caption(f"📄 {s['source_file']} — Page {s['page_number']} ({s['category']})")
+                result = {
+                    "answer": answer,
+                    "intent": intent,
+                    "sources": chunks,
+                    "locations": [],
+                    "status": "ok",
+                    "cached": False,
+                }
+                if prep.get("cacheable"):
+                    save_cached_response(prompt, None, prep["kb_count"], result)
+                append_message(active_nb_id, "assistant", answer, sources=chunks)
+            except Exception as exc:
+                err_text = f"Error generating response from LLM: {exc}"
+                st.markdown(err_text)
+                append_message(active_nb_id, "assistant", err_text, sources=chunks)
 
-    st.session_state["messages"].append(
-        {
-            "role": "assistant",
-            "content": result["answer"],
-            "sources": result.get("sources", []),
-            "cached": result.get("cached", False),
-        }
-    )
+    st.rerun()
