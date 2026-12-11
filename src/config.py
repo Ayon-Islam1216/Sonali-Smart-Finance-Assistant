@@ -1,4 +1,4 @@
-"""Centralized configuration for the Sonali Bank PLC AI Chatbot."""
+"""Centralized configuration for local (Ollama) and live cloud (Groq/Gemini) modes."""
 
 import os
 from pathlib import Path
@@ -9,6 +9,20 @@ try:
 except ImportError:
     pass
 
+
+def _get_setting(key: str, default: str = "") -> str:
+    val = os.getenv(key)
+    if val:
+        return val
+    try:
+        import streamlit as st
+        if key in st.secrets:
+            return str(st.secrets[key])
+    except Exception:
+        pass
+    return default
+
+
 ROOT_DIR = Path(__file__).resolve().parent.parent
 
 DATA_DIR = ROOT_DIR / "data"
@@ -17,25 +31,32 @@ PROCESSED_DIR = DATA_DIR / "processed"
 LOCATIONS_DATA_DIR = DATA_DIR / "locations"
 
 STORAGE_DIR = ROOT_DIR / "storage"
-CHROMA_DIR = Path(os.getenv("CHROMA_DIR", str(STORAGE_DIR / "chroma")))
-SQLITE_DB_PATH = Path(os.getenv("SQLITE_DB_PATH", str(STORAGE_DIR / "locations.db")))
-CACHE_DB_PATH = Path(os.getenv("CACHE_DB_PATH", str(STORAGE_DIR / "cache.db")))
+CHROMA_DIR = Path(_get_setting("CHROMA_DIR", str(STORAGE_DIR / "chroma")))
+SQLITE_DB_PATH = Path(_get_setting("SQLITE_DB_PATH", str(STORAGE_DIR / "locations.db")))
+CACHE_DB_PATH = Path(_get_setting("CACHE_DB_PATH", str(STORAGE_DIR / "cache.db")))
 
 CHUNKS_FILE = PROCESSED_DIR / "chunks.jsonl"
-CHROMA_COLLECTION_NAME = os.getenv("CHROMA_COLLECTION_NAME", "sonali_bank_docs")
+CHROMA_COLLECTION_NAME = _get_setting("CHROMA_COLLECTION_NAME", "sonali_bank_docs")
 
-# Local LLM settings (Ollama)
-OLLAMA_MODEL = os.getenv("OLLAMA_MODEL", "qwen2.5:7b")
-OLLAMA_VISION_MODEL = os.getenv("OLLAMA_VISION_MODEL", "moondream")
-OLLAMA_BASE_URL = os.getenv("OLLAMA_BASE_URL", "http://localhost:11434").rstrip("/")
+# Provider selection: "ollama" | "groq" | "gemini"
+LLM_PROVIDER = _get_setting("LLM_PROVIDER", "ollama").lower()
 
-# Embedding settings ("default" uses ChromaDB's built-in embedder; "ollama" uses Ollama embeddings)
-EMBEDDING_PROVIDER = os.getenv("EMBEDDING_PROVIDER", "default").lower()
-EMBEDDING_MODEL = os.getenv("EMBEDDING_MODEL", "nomic-embed-text")
+# Local Ollama settings
+OLLAMA_MODEL = _get_setting("OLLAMA_MODEL", "qwen2.5:3b")
+OLLAMA_VISION_MODEL = _get_setting("OLLAMA_VISION_MODEL", "moondream")
+OLLAMA_BASE_URL = _get_setting("OLLAMA_BASE_URL", "http://localhost:11434").rstrip("/")
 
-# Ingestion, retrieval & cache parameters
-CHUNK_SIZE = int(os.getenv("CHUNK_SIZE", "800"))
-CHUNK_OVERLAP = int(os.getenv("CHUNK_OVERLAP", "150"))
-TOP_K = int(os.getenv("TOP_K", "3"))
-MAX_DISTANCE = float(os.getenv("MAX_DISTANCE", "1.35"))
-CACHE_SIMILARITY_THRESHOLD = float(os.getenv("CACHE_SIMILARITY_THRESHOLD", "0.80"))
+# Cloud LLM settings (for fast live deployment)
+GROQ_API_KEY = _get_setting("GROQ_API_KEY", "")
+GROQ_MODEL = _get_setting("GROQ_MODEL", "llama-3.1-8b-instant")
+GEMINI_API_KEY = _get_setting("GEMINI_API_KEY", "")
+GEMINI_MODEL = _get_setting("GEMINI_MODEL", "gemini-2.5-flash")
+
+# Embedding & RAG parameters
+EMBEDDING_PROVIDER = _get_setting("EMBEDDING_PROVIDER", "default").lower()
+EMBEDDING_MODEL = _get_setting("EMBEDDING_MODEL", "nomic-embed-text")
+CHUNK_SIZE = int(_get_setting("CHUNK_SIZE", "800"))
+CHUNK_OVERLAP = int(_get_setting("CHUNK_OVERLAP", "150"))
+TOP_K = int(_get_setting("TOP_K", "3"))
+MAX_DISTANCE = float(_get_setting("MAX_DISTANCE", "1.35"))
+CACHE_SIMILARITY_THRESHOLD = float(_get_setting("CACHE_SIMILARITY_THRESHOLD", "0.80"))

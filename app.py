@@ -1,32 +1,59 @@
-"""Phase 7: Streamlit User Interface with Response Cache and PDF/Image Upload."""
+"""Streamlit UI with auto-bootstrap for live cloud deployment, streaming, cache, and uploads."""
 
+from pathlib import Path
 import streamlit as st
 
 from src.cache import cache_count, clear_cache
 from src.chatbot import answer_question
-from src.config import OLLAMA_MODEL
+from src.config import GEMINI_MODEL, GROQ_MODEL, LLM_PROVIDER, LOCATIONS_DATA_DIR, OLLAMA_MODEL
+from src.ingestion import run_ingestion
 from src.llm import check_ollama_health
-from src.locations import locations_count
-from src.retrieval import collection_count
+from src.locations import import_locations_csv, locations_count
+from src.retrieval import build_vector_store, collection_count
 
 st.set_page_config(
-    page_title="Sonali Bank PLC — AI Chatbot Prototype",
+    page_title="Sonali Smart Finance Assistant",
     page_icon="🏦",
     layout="centered",
 )
 
-st.title("🏦 Sonali Bank PLC")
-st.subheader("Sonali Smart Finance Assistant")
+
+@st.cache_resource
+def bootstrap_databases():
+    """Auto-build ChromaDB and SQLite on first run (enables zero-setup cloud deployment)."""
+    if collection_count() == 0:
+        try:
+            count = run_ingestion()
+            if count > 0:
+                build_vector_store(reset=True)
+        except Exception:
+            pass
+    if locations_count() == 0:
+        for candidate in [
+            LOCATIONS_DATA_DIR / "branches_atms.csv",
+            LOCATIONS_DATA_DIR / "sample_branches_atms.csv",
+        ]:
+            if Path(candidate).exists():
+                import_locations_csv(candidate)
+                break
+
+
+bootstrap_databases()
+
+st.title("🏦 Sonali Smart Finance Assistant")
+st.subheader("AI Banking Information Chatbot (Prototype)")
 st.info(
     "Prototype Notice: This assistant provides general banking information from approved "
-    "documents and structured location data. It is not an official banking channel and cannot "
-    "access personal accounts or approve loans."
+    "Sonali Bank PLC documents and structured location data. It is not an official banking "
+    "channel and cannot access personal accounts or approve loans."
 )
+
+active_model = GROQ_MODEL if LLM_PROVIDER == "groq" else (GEMINI_MODEL if LLM_PROVIDER == "gemini" else OLLAMA_MODEL)
 
 with st.sidebar:
     st.header("System Status")
-    ollama_ok, ollama_msg = check_ollama_health()
-    st.write(f"{'🟢' if ollama_ok else '🔴'} **LLM:** {ollama_msg}")
+    llm_ok, llm_msg = check_ollama_health()
+    st.write(f"{'🟢' if llm_ok else '🔴'} **LLM:** {llm_msg}")
     kb_count = collection_count()
     st.write(f"{'🟢' if kb_count > 0 else '🟡'} **Knowledge Base:** {kb_count} chunks")
     loc_count = locations_count()
@@ -56,7 +83,7 @@ with st.sidebar:
     st.divider()
     st.header("Example Questions")
     examples = [
-        "What deposit schemes or FDR options are available?",
+        "What documents are needed to open a savings account?",
         "What documents are required for a personal loan?",
         "Tell me about Sonali e-Sheba and e-Wallet services.",
         "Find Sonali Bank branches in Dhaka.",
@@ -102,7 +129,7 @@ if prompt:
     file_name = uploaded_file.name if uploaded_file else None
 
     with st.chat_message("assistant"):
-        with st.spinner(f"Searching & thinking ({OLLAMA_MODEL})..."):
+        with st.spinner(f"Searching & thinking ({active_model})..."):
             result = answer_question(
                 question=prompt,
                 category_filter=category_filter,
