@@ -48,7 +48,7 @@ OLLAMA_BASE_URL = _get_setting("OLLAMA_BASE_URL", "http://localhost:11434").rstr
 
 # Cloud LLM settings (for fast live deployment)
 GROQ_API_KEY = _get_setting("GROQ_API_KEY", "")
-GROQ_MODEL = _get_setting("GROQ_MODEL", "llama-3.1-8b-instant")
+GROQ_MODEL = _get_setting("GROQ_MODEL", "openai/gpt-oss-20b")
 GEMINI_API_KEY = _get_setting("GEMINI_API_KEY", "")
 GEMINI_MODEL = _get_setting("GEMINI_MODEL", "gemini-2.5-flash")
 

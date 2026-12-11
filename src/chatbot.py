@@ -8,7 +8,7 @@ from src.config import MAX_DISTANCE, TOP_K
 from src.llm import check_ollama_health, generate_grounded_answer
 from src.locations import locations_count, search_locations
 from src.retrieval import collection_count, retrieve_chunks
-from src.safety import check_out_of_scope, classify_intent, validate_input
+from src.safety import check_out_of_scope, classify_intent, match_small_talk, validate_input
 from src.uploads import analyze_uploaded_image, extract_uploaded_pdf_chunks
 
 
@@ -51,6 +51,11 @@ def answer_question(
     blocked_msg = check_out_of_scope(question)
     if blocked_msg:
         return {"answer": blocked_msg, "intent": "out_of_scope", "sources": [], "locations": [], "status": "out_of_scope", "cached": False}
+
+    if not uploaded_file_bytes:
+        small_talk_reply = match_small_talk(question)
+        if small_talk_reply:
+            return {"answer": small_talk_reply, "intent": "small_talk", "sources": [], "locations": [], "status": "ok", "cached": False}
 
     kb_count = collection_count()
 
@@ -172,7 +177,7 @@ def answer_question(
         return result
     except Exception as exc:
         return {
-            "answer": f"Error generating response from Ollama: {exc}",
+            "answer": f"Error generating response from LLM: {exc}",
             "intent": "rag",
             "sources": relevant_chunks,
             "locations": [],
