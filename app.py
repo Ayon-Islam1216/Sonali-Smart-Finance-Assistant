@@ -135,16 +135,18 @@ st.markdown(
 )
 
 
-@st.cache_resource
 def bootstrap_databases():
-    """Auto-build ChromaDB and SQLite on first run (enables zero-setup cloud deployment)."""
+    """Auto-build ChromaDB and SQLite when empty, surfacing any error instead of hiding it."""
+    kb_err = None
     if collection_count() == 0:
         try:
             count = run_ingestion()
             if count > 0:
                 build_vector_store(reset=True)
-        except Exception:
-            pass
+            else:
+                kb_err = "No PDF/TXT files found in data/sources/."
+        except Exception as exc:
+            kb_err = f"KB build failed: {exc}"
     if locations_count() == 0:
         for candidate in [
             LOCATIONS_DATA_DIR / "branches_atms.csv",
@@ -153,9 +155,12 @@ def bootstrap_databases():
             if Path(candidate).exists():
                 import_locations_csv(candidate)
                 break
+    return kb_err
 
 
-bootstrap_databases()
+if "kb_bootstrap_done" not in st.session_state:
+    st.session_state["kb_bootstrap_error"] = bootstrap_databases()
+    st.session_state["kb_bootstrap_done"] = True
 
 # Initialize active notebook in session_state
 notebooks = list_notebooks(limit=20)
@@ -230,6 +235,13 @@ with st.sidebar:
     st.write(f"{'🟢' if llm_ok else '🔴'} **LLM:** {llm_msg}")
     kb_count = collection_count()
     st.write(f"{'🟢' if kb_count > 0 else '🟡'} **Knowledge Base:** {kb_count} chunks")
+    if kb_count == 0:
+        if st.session_state.get("kb_bootstrap_error"):
+            st.caption(f"⚠️ {st.session_state['kb_bootstrap_error']}")
+        if st.button("🔄 Rebuild Knowledge Base", use_container_width=True):
+            with st.spinner("Building Knowledge Base..."):
+                st.session_state["kb_bootstrap_error"] = bootstrap_databases()
+            st.rerun()
     loc_count = locations_count()
     st.write(f"{'🟢' if loc_count > 0 else '🟡'} **Locations DB:** {loc_count} records")
     st.write(f"⚡ **Cached Replies:** {cache_count()}")
