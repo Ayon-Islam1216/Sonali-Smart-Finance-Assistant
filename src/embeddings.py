@@ -5,7 +5,15 @@ import math
 import re
 from typing import List
 
-from chromadb.api.types import Documents, EmbeddingFunction, Embeddings
+try:
+    from chromadb.api.types import Documents, EmbeddingFunction, Embeddings
+except Exception:
+    Documents = List[str]
+    Embeddings = List[List[float]]
+
+    class EmbeddingFunction:
+        pass
+
 from chromadb.utils import embedding_functions
 
 from src.config import EMBEDDING_MODEL, EMBEDDING_PROVIDER, OLLAMA_BASE_URL
