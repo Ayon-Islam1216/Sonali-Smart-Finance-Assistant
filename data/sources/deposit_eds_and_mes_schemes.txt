@@ -1,0 +1,25 @@
+Sonali Bank PLC — Detailed Rules: Education Deposit Scheme (EDS) & Monthly Earning Scheme (MES)
+Official Sources:
+- https://www.sonalibank.com.bd/eds.php
+- https://www.sonalibank.com.bd/mes-554.php
+
+1. Education Deposit Scheme (শিক্ষা সঞ্চয় স্কীম - EDS)
+- Tenure: 10 years.
+- Monthly Installment: BDT 500 or multiples thereof, up to BDT 10,000.
+- Interest Rate (legacy scheme page): 8.00% p.a. compounded (note: deposit-rd-accounts.php also lists 6.50% compounded — verify current circular at branch).
+- Payment Window: 10th to 15th of each month (advance installments allowed).
+- Eligibility: Any Bangladeshi citizen aged 18+; 2 attested passport-size photos; nominee mandatory.
+- Late / Default Rule: After 2 consecutive missed installments, overdue penalty is BDT 1 per BDT 100 per month + reactivation fee BDT 5 per BDT 100 each time (plus BDT 100 flat penalty if overdue >6 months, subject to manager approval).
+- Premature Closing: Within 1 year: principal only. >1 to 3 years: 5% simple. >3 to <5 years: 6% simple. >5 to <10 years: 7% simple.
+- Loan Facility: Up to 90% of surrender value at 2% above deposit interest rate.
+- Bonus: Maturity bonus if no installment is defaulted.
+
+2. Monthly Earning Scheme (মাসিক উপার্জন প্রকল্প - MES)
+- Tenure: 3 years and 5 years.
+- One-time Deposit: BDT 50,000 or multiples thereof.
+- Simple Interest Rate: 9.00% for 3 years; 10.00% for 5 years.
+- Monthly Payout Examples:
+  * BDT 50,000 deposit: BDT 375/month (3Y at 9.00%) | BDT 417/month (5Y at 10.00%)
+  * BDT 1,00,000 deposit: BDT 750/month (3Y at 9.00%) | BDT 834/month (5Y at 10.00%)
+- Premature Closing: Within 1 year: principal minus withdrawn monthly profit. >1 to <3 years: 7% simple minus withdrawn profit. >3 to <5 years: 8% simple minus withdrawn profit.
+- Loan Facility: Up to 90% of surrender value at 2% above deposit interest rate.

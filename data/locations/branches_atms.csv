@@ -1,113 +1,287 @@
 name,location_type,district,area,address,routing_number,service_hours,is_sample
-Local Office,branch,Dhaka,Motijheel,"35-44 Motijheel Commercial Area, Dhaka 1000",,,0
-Wage Earner'S Corporate Branch,branch,Dhaka,Dilkusha,"62 Dilkusha C/A, Dhaka-1000",,,0
-Shahid Abrar Fahad Avenue Corporate Branch,branch,Dhaka,Motijheel,"Shahid Abrar Fahad Avenue, Dhaka",,,0
-Dhaka Cantt. Corporate Branch,branch,Dhaka,Cantonment,"Cantonment, Dhaka",,,0
-Gulshan Corporate Branch,branch,Dhaka,Gulshan,"48 Gulshan, Dhaka 1212",,,0
-Uttara Model Town Corp. Branch,branch,Dhaka,Uttara,"Road No. 7, Sector 4, Uttara Model Town, Dhaka",,,0
-Hazrat Shahjalal Intl Airport Corp. Branch,branch,Dhaka,Airport,"Concourse Hall, Ground Floor, Hazrat Shahjalal Intl Airport, Dhaka",,,0
-Bogura Corporate Branch,branch,Bogura,Bogura Sadar,"Bogra Sadar, Bogura",,,0
-Agrabad Corporate Branch,branch,Chattogram,Agrabad,"Agrabad, Chattogram, Bangladesh",,,0
-Railway Building Branch,branch,Chattogram,Railway Building,"Railway Building, Chattogram",,,0
-Wage Earner'S Corp. Branch Chattogram,branch,Chattogram,Dhaniala Para,"H M Rahman Plaza, 1154 D.T. Road, Dhaniala Para, Chattogram",,,0
-Teknaf Branch,branch,Coxs Bazar,Teknaf Sadar,"Sea Coral Resort, 1st Floor, Holding-216, Ward-08, Teknaf Sadar, Cox's Bazar",,,0
-Bahaddarhat Branch,branch,Chattogram,Bahaddarhat,"Bahaddarhat, Chandgaon, Chattogram",,,0
-Laldighi Corp. Branch,branch,Chattogram,Anderkilla,"Holding No-317/315/368, Moholla-Anderkilla, Ward No-32, Chattogram",,,0
-Khatunganj Branch,branch,Chattogram,Khatunganj,"Holding No: 59/73, Pathorghata, Khatungonj Road, Kotowali, Chattogram",,,0
-Cumilla Corporate Branch,branch,Cumilla,Monohorpur,"Monohorpur, Cumilla Sadar, Cumilla",,,0
-Brahmanbaria Corp. Branch,branch,Brahmanbaria,Sadar,"344 Court Road, Brahmanbaria",,,0
-Dilkusha Corporate Branch,branch,Dhaka,Dilkusha,"Dilkusha, Dhaka",,,0
-Foreign Exchange Corp. Branch,branch,Dhaka,Motijheel,"11/2 Toyenbee Circular Road, Motijheel C/A, Dhaka-1000",,,0
-Shilpa Bhaban Corporate Branch,branch,Dhaka,Motijheel,"91 Motijheel C/A, Dhaka",,,0
-B. Wapda Corporate Branch,branch,Dhaka,Motijheel,"B-Wapda Bhaban, Holding No-12, Motijheel B/A, Dhaka",,,0
-Green Road Branch,branch,Dhaka,Green Road,"167 Green Road, Dhaka",,,0
-Dinajpur Corporate Branch,branch,Dinajpur,Dinajpur Sadar,"Dinajpur Sadar, Dinajpur",,,0
-Panchagarh Branch,branch,Panchagarh,Sadar,"Masjidpara, Tetulia Road, Panchagarh",,,0
-Jashore Corporate Branch,branch,Jashore,Jashore Sadar,"Jessore Sadar, Jashore",,,0
-Daulatpur Corp. Branch,branch,Khulna,Daulatpur,"Daulatpur, Khulna",,,0
-Khulna Corporate Branch,branch,Khulna,Khulna Sadar,"Khulna Sadar, Khulna",,,0
-Satkhira Corp. Branch,branch,Satkhira,Satkhira Sadar,"Sadar Thana Road, Satkhira Sadar",,,0
-Kushtia Corp. Branch,branch,Kushtia,Sadar,Kushtia,,,0
-Mymensingh Corp. Branch,branch,Mymensingh,Kotwali,"Kotwali, Mymensingh",,,0
-Foreign Exchange Branch Narayanganj,branch,Narayanganj,Sadar,"6 Sanatan Pal Lane, Narayanganj",,,0
-Narayanganj Corp. Branch,branch,Narayanganj,Chashara,"Chashara, Narayanganj",,,0
-Sirajganj Corp. Branch,branch,Sirajganj,Sirajganj Sadar,"Bahirgola, Sirajgonj Sadar, Sirajganj",,,0
-Payra Bandar Branch,branch,Patuakhali,Kalapara,"Multipurpose Building, 1st Floor, Payra Port, Kalapara, Patuakhali",,,0
-Hotel Intercontinental Corp. Branch,branch,Dhaka,Minto Road,"Hotel InterContinental (Sheraton), Minto Road, Dhaka",,,0
-Ramna Corporate Branch,branch,Dhaka,Ramna,"Ramna, Dhaka 1000",,,0
-Rajshahi Corporate Branch,branch,Rajshahi,Boalia,"Alupatty Ghoramara-611, Boalia, Rajshahi",,,0
-Chapainawabganj Branch,branch,Chapainawabganj,Sadar,"Kanthal Bagicha, Chapainawabganj",,,0
-Rangpur Corp. Branch,branch,Rangpur,Station Road,"Station Road, Rangpur",,,0
-Lalmonirhat Branch,branch,Lalmonirhat,Sadar,"Sornikerpotti, Lalmonirhat",,,0
-Chawk Bazar Corp. Branch,branch,Dhaka,Chawkbazar,"41 Imamganj, Chawkbazar, Dhaka-1211",,,0
-Sadarghat Corporate Branch,branch,Dhaka,Sadarghat,"1 Johnson Road, Liakat Avenue, Sadarghat, Sutrapur, Dhaka",,,0
-Dargagate Corporate Branch,branch,Sylhet,Ambhorkana,"1st Floor, Laise Super Market, Ambhorkana, Sadar, Sylhet",,,0
-Sylhet Corporate Branch,branch,Sylhet,Zindabazar,"Zindabazar, Sylhet",,,0
-Habiganj Branch,branch,Habiganj,Sadar,"Thana Road, Habiganj",,,0
-Foreign Exchange Branch Moulvibazar,branch,Moulvibazar,Moulvibazar Sadar,"Berir Par, Moulvibazar Sadar, Moulvibazar",,,0
-Chhatak Branch,branch,Sunamganj,Chhatak,"Tahir Plaza, Chhatak, Sunamganj",,,0
-Sunamganj Corp. Branch,branch,Sunamganj,Sadar,"DS Road, Sunamganj",,,0
-Barguna Court Building Branch ATM,atm,Barguna,Barishal,"Barguna Court Building Branch, Barguna",,,0
-Barishal Corporate Branch ATM Booth,atm,Barishal,Barishal,"Barishal Corporate Branch, Barishal",,,0
-DC Office Barishal ATM Booth,atm,Barishal,Barishal,"DC Office / Barishal Corporate Branch, Barishal",,,0
-Bhola Branch ATM,atm,Bhola,Barishal,"Bhola Branch, Bhola",,,0
-Patuakhali Br GRG ATM,atm,Patuakhali,Barishal,"Patuakhali Branch, Patuakhali",,,0
-Pirojpur Branch GRG ATM,atm,Pirojpur,Barishal,"Pirojpur Branch, Pirojpur",,,0
-Agrabad Corporate Branch NCR ATM,atm,Chattogram,Agrabad,"Agrabad Corporate Branch, Chattogram",,,0
-CUET Branch ATM,atm,Chattogram,Raozan,"CUET Branch, Chattogram",,,0
-Bahaddarhat Branch ATM,atm,Chattogram,Bahaddarhat,"Bahaddarhat Branch, Chattogram",,,0
-Laldighi GRG ATM,atm,Chattogram,Anderkilla,"Laldighi Corporate Branch, Chattogram",,,0
-Bandarban Branch ATM,atm,Bandarban,Sadar,Bandarban Sadar Branch,,,0
-Cox's Bazar Br GRG ATM,atm,Cox'S Bazar,Sadar,Cox's Bazar Branch,,,0
-Cumilla Corporate NCR ATM,atm,Cumilla,Sadar,"Cumilla Corporate Branch, Cumilla",,,0
-Brahmanbaria Branch NCR ATM,atm,Brahmanbaria,Sadar,Brahmanbaria Corporate Branch,,,0
-Feni Br GRG ATM,atm,Feni,Sadar,"Feni Branch, Feni",,,0
-Noakhali Branch GRG ATM,atm,Noakhali,Sadar,Noakhali Corporate Branch,,,0
-Local Office Branch NCR ATM,atm,Dhaka,Motijheel,"Local Office, Motijheel, Dhaka",,,0
-Mukarram Bhaban Gate DU ATM,atm,Dhaka,Shahbagh,"Dhaka University Corporate Branch, Dhaka",,,0
-BPO Shantinagar Branch ATM,atm,Dhaka,Shantinagar,"Malibagh / Shantinagar, Dhaka",,,0
-Lalmatia Branch ATM,atm,Dhaka,Lalmatia,"Lalmatia Branch, Dhaka",,,0
-Ramna Corporate Branch NCR ATM,atm,Dhaka,Ramna,"Ramna Corporate Branch, Dhaka",,,0
-BUET Branch NCR ATM,atm,Dhaka,Palashi,"BUET Branch, Dhaka",,,0
-Dhaka Cantt. Corp. Branch NCR ATM,atm,Dhaka,Cantonment,"Dhaka Cantt. Corp. Branch, Dhaka",,,0
-Sadarghat Corporate Branch ATM,atm,Dhaka,Sadarghat,"Sadarghat Corporate Branch, Dhaka",,,0
-New Market NCR ATM,atm,Dhaka,New Market,"New Market Branch, Dhaka",,,0
-BPO Wari NCR ATM,atm,Dhaka,Wari,"Wari Branch, Dhaka",,,0
-BPO Mohammadpur Bazar NCR ATM,atm,Dhaka,Mohammadpur,"Mohammadpur Bazar Branch, Dhaka",,,0
-Dhanmondi Corp Branch NCR ATM,atm,Dhaka,Dhanmondi,"Dhanmondi Corp Branch, Dhaka",,,0
-Savar Branch NCR-NW ATM,atm,Dhaka,Savar,"Savar, Dhaka",,,0
-Mirpur Section-1 NCR ATM,atm,Dhaka,Mirpur,"Mirpur Section-1, Dhaka",,,0
-Hazrat Shahjalal Intl Airport ATM,atm,Dhaka,Airport,"Hazrat Shahjalal Intl Airport, Dhaka",,,0
-Jatio Sangsad NCR-NW ATM,atm,Dhaka,Sher-e-Bangla Nagar,"Jatio Sangsad Bhaban Branch, Dhaka",,,0
-Dilkusha Corp Br GRG ATM,atm,Dhaka,Dilkusha,"Dilkusha Corp Branch, Dhaka",,,0
-Shilpabhaban Corp GRG ATM,atm,Dhaka,Motijheel,"Shilpabhaban Corp Branch, Dhaka",,,0
-Supreme Court Br GRG ATM,atm,Dhaka,Shahbagh,"Supreme Court Branch, Dhaka",,,0
-Mohakhali Br GRG ATM,atm,Dhaka,Mohakhali,"Mohakhali Branch, Dhaka",,,0
-Tejgaon I/A Br GRG ATM,atm,Dhaka,Tejgaon,"Tejgaon Industrial Area Branch, Dhaka",,,0
-BPO Uttara Model Town GRG ATM,atm,Dhaka,Uttara,"Uttara Model Town Branch, Dhaka",,,0
-Segunbagicha Br GRG ATM,atm,Dhaka,Segunbagicha,"Segunbagicha Branch, Dhaka",,,0
-Faridpur Corporate Branch NCR-NW ATM,atm,Faridpur,Sadar,Faridpur Corporate Branch,,,0
-Gazipur Court Building Branch NCR ATM,atm,Gazipur,Sadar,"Gazipur Court Building Branch, Gazipur",,,0
-National University Br GRG ATM,atm,Gazipur,Board Bazar,"National University Branch, Gazipur",,,0
-Gopalganj Br GRG ATM,atm,Gopalganj,Sadar,Gopalganj Branch,,,0
-Kishoreganj Branch NCR ATM,atm,Kishoreganj,Sadar,Kishoreganj Branch,,,0
-Narayanganj Corp-2 NCR ATM,atm,Narayanganj,Sadar,Narayanganj Corp Branch,,,0
-Narsingdi Br GRG ATM,atm,Narsingdi,Sadar,"Narsingdi Branch, Narsingdi",,,0
-Tangail Corp Br GRG ATM,atm,Tangail,Sadar,Tangail Corp Branch,,,0
-Khulna Corporate NCR-NW ATM,atm,Khulna,Sadar,"Khulna Corporate Branch, Khulna",,,0
-KDA New Market Branch Khulna ATM,atm,Khulna,New Market,"KDA New Market Branch, Khulna",,,0
-Jashore Corporate NCR-NW ATM,atm,Jashore,Sadar,"Jashore Corp Branch, Jashore",,,0
-Kushtia Br GRG ATM,atm,Kushtia,Sadar,Kushtia Branch,,,0
-Satkhira Branch ATM,atm,Satkhira,Sadar,"Satkhira Branch, Satkhira",,,0
-Mymensingh Corp. NCR-NW ATM,atm,Mymensingh,Sadar,Mymensingh Corp. Branch,,,0
-JKKNI University NCR-NW ATM,atm,Mymensingh,Trishal,Jatiya Kabi Kazi Nazrul Islam University Branch,,,0
-Bogura Corporate NCR-NW ATM,atm,Bogura,Sadar,"Bogura Corporate Branch, Bogura",,,0
-Rajshahi Corporate Branch NCR ATM,atm,Rajshahi,Sadar,"Rajshahi Corporate Branch, Rajshahi",,,0
-Pabna Br GRG ATM,atm,Pabna,Sadar,"Pabna Branch, Pabna",,,0
-Dinajpur Corp NCR-NW ATM,atm,Dinajpur,Sadar,"Dinajpur Corporate Branch, Dinajpur",,,0
-Rangpur Corp-2 NCR ATM,atm,Rangpur,Sadar,"Rangpur Corporate Branch, Rangpur",,,0
-Sylhet Corporate Branch ATM Booth,atm,Sylhet,Sadar,"Sylhet Corporate Branch, Sylhet",,,0
-Dargagate Br ATM Amborkhana,atm,Sylhet,Ambhorkana,"Dargagate Branch, Sylhet",,,0
-SUST NCR-NW ATM,atm,Sylhet,Akhalia,"SUST Branch, Sylhet",,,0
-Sunamganj Branch GRG ATM,atm,Sunamganj,Sadar,"Sunamganj Branch, Sunamganj",,,0
-Moulvibazar Sylhet ATM,atm,Moulvibazar,Sadar,Moulvibazar Branch,,,0
+Sonali Bank PLC - Local Office,branch,Dhaka,Dhaka,"35-44 Motijheel Commercial Area, Dhaka 1000 | Email: gmloffice@sonalibank.com.bd | Mobile: 01313491021 | SWIFT: BSONBDDHLOD",,Sun-Thu 10:00 AM - 4:00 PM (Verify at branch),0
+Sonali Bank PLC - Wage Earner'S Corporate Branch,branch,Dhaka,Dhaka,"62 Dilkhusa C/A, Dhaka-1000 | Email: wagedilcorp@sonalibank.com.bd | Mobile: 01713046354 | SWIFT: BSONBDDHWEB",,Sun-Thu 10:00 AM - 4:00 PM (Verify at branch),0
+Sonali Bank PLC - Shahid Abrar Fahad Avenue Corporate Branch,branch,Dhaka,Dhaka,"Shahid Abrar Fahad Avenue, Dhaka | Email: bbavecorp@sonalibank.com.bd | Mobile: 01769110069 | SWIFT: BSONBDDHBBA",,Sun-Thu 10:00 AM - 4:00 PM (Verify at branch),0
+Sonali Bank PLC - Dhaka Cantt. Corporate Branch,branch,Dhaka,Dhaka,"Cantonment, Dhaka | Email: dhakacanttcorp@sonalibank.com.bd | Mobile: 01713046360 | SWIFT: BSONBDDHCNT",,Sun-Thu 10:00 AM - 4:00 PM (Verify at branch),0
+Sonali Bank PLC - Gulshan Corporate Branch,branch,Dhaka,Dhaka,"48 Gulshan, Dhaka 1212 | Email: brgulshan@sonalibank.com.bd | Mobile: 01730780989 | SWIFT: BSONBDDHGUL",,Sun-Thu 10:00 AM - 4:00 PM (Verify at branch),0
+Sonali Bank PLC - Uttara Model Town Corp. Branch,branch,Dhaka,Dhaka,"Road No. 7, Sector 4, Uttara Model Town, Dhaka | Email: bruttaramt@sonalibank.com.bd | Mobile: 01777738990 | SWIFT: BSONBDDHUMT",,Sun-Thu 10:00 AM - 4:00 PM (Verify at branch),0
+Sonali Bank PLC - Hazrat Shahjalal Intl Airport Corp. Branch,branch,Dhaka,Dhaka,"Concors Hall, Ground Floor, Hazrat Shahjalal Intl Airport, Dhaka | Email: brhsiap@sonalibank.com.bd | Mobile: 01713035178 | SWIFT: BSONBDDHSIA",,Sun-Thu 10:00 AM - 4:00 PM (Verify at branch),0
+Sonali Bank PLC - Bogura Corporate Branch,branch,Bogura,Bogura,"Bogra Sadar, Bogura | Email: bogracorp@sonalibank.com.bd | Mobile: 01716961400 | SWIFT: BSONBDDHBOG",,Sun-Thu 10:00 AM - 4:00 PM (Verify at branch),0
+Sonali Bank PLC - Agrabad Corporate Branch,branch,Chattogram,Chattogram,"Agrabad, Chattogram, Bangladesh | Email: agrabadcorp@sonalibank.com.bd | Mobile: 01713103598 | SWIFT: BSONBDDHAGR",,Sun-Thu 10:00 AM - 4:00 PM (Verify at branch),0
+Sonali Bank PLC - Railway Building Branch,branch,Chattogram,Chattogram,"Railway Building, Chattogram | Email: brrailwayctg@sonalibank.com.bd | Mobile: 01713758460 | SWIFT: BSONBDDHRWB",,Sun-Thu 10:00 AM - 4:00 PM (Verify at branch),0
+Sonali Bank PLC - Wage Earner'S Corp. Branch Chattogram,branch,Chattogram,Chattogram,"H M Rahman Plaza, 1154, D.T. Road, Dhaniala Para, Chattogram | Email: wagectgcorp@sonalibank.com.bd | Mobile: 01755632913 | SWIFT: BSONBDDHWEC",,Sun-Thu 10:00 AM - 4:00 PM (Verify at branch),0
+Sonali Bank PLC - Teknaf Branch,branch,Coxs Bazar,Coxs Bazar,"Sea Coral Resort, 1st Floor, Holding-216, Ward-08, Teknaf Sadar, Cox's Bazar | Email: brteknaf@sonalibank.com.bd | Mobile: 01730317609",,Sun-Thu 10:00 AM - 4:00 PM (Verify at branch),0
+Sonali Bank PLC - Bahaddarhat Branch,branch,Chattogram,Chattogram,"Bahaddarhat, Chandgaon, Chattogram | Email: brbahaddarhat@sonalibank.com.bd | Mobile: 01777738992 | SWIFT: BSONBDDHBHT",,Sun-Thu 10:00 AM - 4:00 PM (Verify at branch),0
+Sonali Bank PLC - Laldighi Corp. Branch,branch,Chattogram,Chattogram,"Holding No-317/315/368, Moholla-Anderkilla, Ward No-32 Circle-03, Chattogram | Email: laldighicorp@sonalibank.com.bd | Mobile: 01713103883 | SWIFT: BSONBDDHCTG",,Sun-Thu 10:00 AM - 4:00 PM (Verify at branch),0
+Sonali Bank PLC - Khatunganj Branch,branch,Chattogram,Chattogram,"Holding No: 59/73 (Former 56), Ward No: 35, Pathorghata, Khatungonj Road, Kotowali, Chattogram | Email: brkhatungonj@sonalibank.com.bd | Mobile: 01601028592 | SWIFT: BSONBDDHKHA",,Sun-Thu 10:00 AM - 4:00 PM (Verify at branch),0
+Sonali Bank PLC - Cumilla Corporate Branch,branch,Cumilla,Cumilla,"Monohorpur, Cumilla Sadar, Cumilla | Email: comillacorp@sonalibank.com.bd | Mobile: 01730092496 | SWIFT: BSONBDDHDCCB",,Sun-Thu 10:00 AM - 4:00 PM (Verify at branch),0
+Sonali Bank PLC - Brahmanbaria Corp. Branch,branch,Brahmanbaria,Brahmanbaria,"344 Court Road, Brahmanbaria | Email: brbbaria@sonalibank.com.bd | Mobile: 01769110129 | SWIFT: BSONBDDHBRM",,Sun-Thu 10:00 AM - 4:00 PM (Verify at branch),0
+Sonali Bank PLC - Dilkusha Corporate Branch,branch,Dhaka,Dhaka,"Dilkusha, Dhaka | Email: dilkushacorp@sonalibank.com.bd | Mobile: 01713046353 | SWIFT: BSONBDDHDIL",,Sun-Thu 10:00 AM - 4:00 PM (Verify at branch),0
+Sonali Bank PLC - Foreign Exchange Corp. Branch Dhaka,branch,Dhaka,Dhaka,"11/2, Toyenbee Circular Road, Motijheel C/A, Dhaka-1000 | Email: dilkushafexcorp@sonalibank.com.bd | Mobile: 01713121660 | SWIFT: BSONBDDHFEB",,Sun-Thu 10:00 AM - 4:00 PM (Verify at branch),0
+Sonali Bank PLC - Shilpa Bhaban Corporate Branch,branch,Dhaka,Dhaka,"91, Motijheel C/A, Dhaka | Email: shilpacorp@sonalibank.com.bd | Mobile: 01713046351 | SWIFT: BSONBDDHSLP",,Sun-Thu 10:00 AM - 4:00 PM (Verify at branch),0
+Sonali Bank PLC - B. Wapda Corporate Branch,branch,Dhaka,Dhaka,"B-Wapda Bhaban, Holding No-12, Show Room No-6&7 (Ground Floor), Ward No-08, Motijheel B/A, Dhaka | Email: bwapdacorp@sonalibank.com.bd | Mobile: 01720519040 | SWIFT: BSONBDDHBWP",,Sun-Thu 10:00 AM - 4:00 PM (Verify at branch),0
+Sonali Bank PLC - Green Road Branch,branch,Dhaka,Dhaka,"167, Green Road, Dhaka | Email: brgreenroad@sonalibank.com.bd | Mobile: 01730780988 | SWIFT: BSONBDDHGRN",,Sun-Thu 10:00 AM - 4:00 PM (Verify at branch),0
+Sonali Bank PLC - Dinajpur Corporate Branch,branch,Dinajpur,Dinajpur,"Dinajpur Sadar, Dinajpur | Email: dinajpurcorp@sonalibank.com.bd | Mobile: 01755515216 | SWIFT: BSONBDDHDNJ",,Sun-Thu 10:00 AM - 4:00 PM (Verify at branch),0
+Sonali Bank PLC - Panchagarh Branch,branch,Panchagarh,Panchagarh,"Masjidpara, Tetulia Road, Panchagarh | Email: brpanchagar@sonalibank.com.bd | Mobile: 01755584836 | SWIFT: BSONBDDHPGR",,Sun-Thu 10:00 AM - 4:00 PM (Verify at branch),0
+Sonali Bank PLC - Jashore Corporate Branch,branch,Jashore,Jashore,"Jessore Sadar, Jashore | Email: jessorecorp@sonalibank.com.bd | SWIFT: BSONBDDHJSR",,Sun-Thu 10:00 AM - 4:00 PM (Verify at branch),0
+Sonali Bank PLC - Daulatpur Corp. Branch,branch,Khulna,Khulna,"Daulatpur, Khulna | Email: daulatpurcorp@sonalibank.com.bd | Mobile: 01755596438 | SWIFT: BSONBDDHDAU",,Sun-Thu 10:00 AM - 4:00 PM (Verify at branch),0
+Sonali Bank PLC - Khulna Corporate Branch,branch,Khulna,Khulna,"Khulna Sadar, Khulna | Email: khulnacorp@sonalibank.com.bd | Mobile: 01713400738 | SWIFT: BSONBDDHDKHU",,Sun-Thu 10:00 AM - 4:00 PM (Verify at branch),0
+Sonali Bank PLC - Satkhira Corp. Branch,branch,Satkhira,Satkhira,"Sadar Thana Road, Satkhira Sadar, Satkhira | Email: brsatkhira@sonalibank.com.bd | Mobile: 01551761554 | SWIFT: BSONBDDHSAT",,Sun-Thu 10:00 AM - 4:00 PM (Verify at branch),0
+Sonali Bank PLC - Kushtia Corp. Branch,branch,Kushtia,Kushtia,Kushtia | Email: brkustia@sonalibank.com.bd | Mobile: 01730357756 | SWIFT: BSONBDDHKST,,Sun-Thu 10:00 AM - 4:00 PM (Verify at branch),0
+Sonali Bank PLC - Mymensingh Corp. Branch,branch,Mymensingh,Mymensingh,"Kotwali, Mymensingh | Email: msinghcorp@sonalibank.com.bd | Mobile: 01755639489 | SWIFT: BSONBDDHMYM",,Sun-Thu 10:00 AM - 4:00 PM (Verify at branch),0
+Sonali Bank PLC - Foreign Exchange Branch Narayanganj,branch,Narayanganj,Narayanganj,"6, Sanatan Pal Lane, Narayanganj | Email: brfex@sonalibank.com.bd | Mobile: 01730318031 | SWIFT: BSONBDDHLAD",,Sun-Thu 10:00 AM - 4:00 PM (Verify at branch),0
+Sonali Bank PLC - Narayanganj Corp. Branch,branch,Narayanganj,Narayanganj,"Chashara, Narayanganj | Email: ngonjcorp@sonalibank.com.bd | Mobile: 01713046357 | SWIFT: BSONBDDHNAR",,Sun-Thu 10:00 AM - 4:00 PM (Verify at branch),0
+Sonali Bank PLC - Sirajganj Corp. Branch,branch,Sirajganj,Sirajganj,"Bahirgola, Sirajgonj Sadar, Sirajganj | Email: brsirajgonj@sonalibank.com.bd | Mobile: 01714013229 | SWIFT: BSONBDDHSRJ",,Sun-Thu 10:00 AM - 4:00 PM (Verify at branch),0
+Sonali Bank PLC - Payra Bandar Branch,branch,Patuakhali,Patuakhali,"Multipurpose Building, 1st Floor, Payra Port, Kalapara, Patuakhali | Email: brpayrabondor@sonalibank.com.bd | Mobile: 01722788478 | SWIFT: BSONBDDHPBB",,Sun-Thu 10:00 AM - 4:00 PM (Verify at branch),0
+Sonali Bank PLC - Hotel Intercontinental Corp. Branch,branch,Dhaka,Dhaka,"Hotel Sheraton, Minto Road, Dhaka | Email: brhsheraton@sonalibank.com.bd | Mobile: 01730351744 | SWIFT: BSONBDDHHST",,Sun-Thu 10:00 AM - 4:00 PM (Verify at branch),0
+Sonali Bank PLC - Ramna Corporate Branch,branch,Dhaka,Dhaka,"Ramna, Dhaka 1000 | Email: ramnacorp@sonalibank.com.bd | Mobile: 01324417023 | SWIFT: BSONBDDHRAM",,Sun-Thu 10:00 AM - 4:00 PM (Verify at branch),0
+Sonali Bank PLC - Rajshahi Corporate Branch,branch,Rajshahi,Rajshahi,"Alupatty Ghoramara-611, Boalia, Rajshahi | Email: rajshahicorp@sonalibank.com.bd | Mobile: 01777738994 | SWIFT: BSONBDDHRAJ",,Sun-Thu 10:00 AM - 4:00 PM (Verify at branch),0
+Sonali Bank PLC - Chapainawabganj Branch,branch,Chapainawabganj,Chapainawabganj,"Kanthal Bagicha, Chapainawabganj | Email: brchapaing@sonalibank.com.bd | Mobile: 01707156698 | SWIFT: BSONBDDHCHP",,Sun-Thu 10:00 AM - 4:00 PM (Verify at branch),0
+Sonali Bank PLC - Rangpur Corp. Branch,branch,Rangpur,Rangpur,"Station Road, Rangpur | Email: rangpurcorp@sonalibank.com.bd | Mobile: 01713274493 | SWIFT: BSONBDDHRNG",,Sun-Thu 10:00 AM - 4:00 PM (Verify at branch),0
+Sonali Bank PLC - Lalmonirhat Branch,branch,Lalmonirhat,Lalmonirhat,"Sornikerpotti, Lalmonirhat | Email: brlalmonirhat@sonalibank.com.bd | Mobile: 01755584860 | SWIFT: BSONBDDHLAL",,Sun-Thu 10:00 AM - 4:00 PM (Verify at branch),0
+Sonali Bank PLC - Chawk Bazar Corp. Branch,branch,Dhaka,Dhaka,"41, Imamganj, Chawkbazar, Dhaka-1211 | Email: chowkbzcorp@sonalibank.com.bd | Mobile: 01730313018 | SWIFT: BSONBDDHCWK",,Sun-Thu 10:00 AM - 4:00 PM (Verify at branch),0
+Sonali Bank PLC - Sadarghat Corporate Branch,branch,Dhaka,Dhaka,"1, Jonson Road, Liakat Avenue, Sadarghat, Sutrapur, Dhaka | Email: sadarghatcorp@sonalibank.com.bd | Mobile: 01713046356 | SWIFT: BSONBDDHSDR",,Sun-Thu 10:00 AM - 4:00 PM (Verify at branch),0
+Sonali Bank PLC - Dargagate Corporate Branch,branch,Sylhet,Sylhet,"1st Floor, Laise Super Market, Ambhorkana, Sadar, Sylhet | Email: dargacorp@sonalibank.com.bd | Mobile: 01755632911 | SWIFT: BSONBDDHDGT",,Sun-Thu 10:00 AM - 4:00 PM (Verify at branch),0
+Sonali Bank PLC - Sylhet Corporate Branch,branch,Sylhet,Sylhet,"Zindabazar, Sylhet | Email: sylhetcorp@sonalibank.com.bd | Mobile: 01708159308 | SWIFT: BSONBDDHSYL",,Sun-Thu 10:00 AM - 4:00 PM (Verify at branch),0
+Sonali Bank PLC - Habiganj Branch,branch,Habiganj,Habiganj,"Thana Road, Habiganj | Email: brhabiganj@sonalibank.com.bd | Mobile: 01755635104",,Sun-Thu 10:00 AM - 4:00 PM (Verify at branch),0
+Sonali Bank PLC - Foreign Exchange Branch Moulvibazar,branch,Moulvibazar,Moulvibazar,"Berir Par, Moulvibazar Sadar, Moulvibazar | Email: brfembazar@sonalibank.com.bd | Mobile: 01324433921 | SWIFT: BSONBDDHDMLV",,Sun-Thu 10:00 AM - 4:00 PM (Verify at branch),0
+Sonali Bank PLC - Chhatak Branch,branch,Sunamganj,Sunamganj,"Tahir Plaza, Chhatak, Sunamganj | Email: brchatak@sonalibank.com.bd | Mobile: 01709632491 | SWIFT: BSONBDDHCTK",,Sun-Thu 10:00 AM - 4:00 PM (Verify at branch),0
+Sonali Bank PLC - Sunamganj Corp. Branch,branch,Sunamganj,Sunamganj,"DS Road, Sunamganj | Email: brsunamganj@sonalibank.com.bd | Mobile: 01709632490 | SWIFT: BSONBDDHSNG",,Sun-Thu 10:00 AM - 4:00 PM (Verify at branch),0
+Barguna Court Building Branch ATM (SobaA300),atm,Barguna,Barisal,"Related Branch: Barguna Court Building Branch, Barguna",,24 Hours (Typical),0
+Jhalakathi Court Building Br_GRG_ZZ_ATM (SOjcA202),atm,Jhalakathi,Barisal,Related Branch: Jhalakathi Court Building Branch,,24 Hours (Typical),0
+Barishal Corporate Branch ATM Booth (SObrA125),atm,Barishal,Barishal,"Related Branch: Barishal Corporate Branch, Barishal",,24 Hours (Typical),0
+DC Office Barishal ATM Booth (SObdA194),atm,Barishal,Barishal,"Related Branch: Barishal Corporate Branch, Barishal",,24 Hours (Typical),0
+Bhola Branch ATM (SOblaA76),atm,Bhola,Barishal,"Related Branch: Bhola Branch, Bhola",,24 Hours (Typical),0
+Bhola Br.NCR_NW ATM (SObhA165),atm,Bhola,Barishal,Related Branch: Bhola Br.NCR_NW ATM,,24 Hours (Typical),0
+New Town Branch ATM (SOnewA68),atm,Patuakhali,Barishal,"Related Branch: New Town Branch, Patuakhali",,24 Hours (Typical),0
+Patuakhali Br_GRG_ZZ_ATM (SOpbA203),atm,Patuakhali,Barishal,"Related Branch: Patuakhali Branch, Patuakhali",,24 Hours (Typical),0
+New Town Branch GRG ATM (SOntA 284),atm,Patuakhali,Barishal,"Related Branch: New Town Branch, Patuakhali",,24 Hours (Typical),0
+Pirojpur DC office NCR-NW ATM (SOprA128),atm,Pirojpur,Barishal,"Related Branch: Pirojpur Branch, Pirojpur",,24 Hours (Typical),0
+Pirojpur Branch GRG ATM (SOprA306),atm,Pirojpur,Barishal,"Related Branch: Pirojpur Branch, Pirojpur",,24 Hours (Typical),0
+Chandpur Branch ATM (SOchaA71),atm,Chandpur,Chattogram,Related Branch: Chandpur Branch,,24 Hours (Typical),0
+DC office Chandpur GRG ATM (SOdcA297),atm,Chandpur,Chattogram,Related Branch: Chandpur Branch,,24 Hours (Typical),0
+"Custom House, Ctg NCR-NW ATM (SOcsA132)",atm,Chattogram,Chattogram,"Related Branch: Custom House Branch, Chattogram",,24 Hours (Typical),0
+"New Court Building Branch ATM, Rangamati (SOrngA61)",atm,Rangamati,Chattogram,"Related Branch: New Court Building Branch, Rangamati",,24 Hours (Typical),0
+Bandarban Branch ATM (SObbA205),atm,Bandarban,Chattogram,Related Branch: Bandarban Sadar Branch,,24 Hours (Typical),0
+Court Hill Branch ATM CTG (SOchlA59),atm,Chattogram,Chattogram,Related Branch: Court Hill Branch Chattogram,,24 Hours (Typical),0
+BPO New Market Branch ATM (BPnmkA12),atm,Chattogram,Chattogram,"Related Branch: New Market Branch, Chattogram",,24 Hours (Typical),0
+Agrabad Corporate Branch NCR ATM (SOAgra115),atm,Chattogram,Chattogram,"Related Branch: Agrabad Corporate, Chattogram",,24 Hours (Typical),0
+CUET Branch ATM (SOchuA116),atm,Chattogram,Chattogram,"Related Branch: CUET Branch, Chattogram",,24 Hours (Typical),0
+Port-02 (Sonali-117) (SONALI-117),atm,Chattogram,Chattogram,"Related Branch: Port Branch, Chattogram",,24 Hours (Typical),0
+"Bahaddarhat Branch, Ctg (SObdA186)",atm,Chattogram,Chattogram,"Related Branch: Bahaddarhat Branch, Ctg",,24 Hours (Typical),0
+Laldighi_GRG_ZZ_ATM (SOlaA187),atm,Chattogram,Chattogram,"Related Branch: Laldighi Corp Branch, Chattogram",,24 Hours (Typical),0
+Port-01 (Sonali-188) (SONALI-188),atm,Chattogram,Chattogram,"Related Branch: Port Branch, Chattogram",,24 Hours (Typical),0
+Port-03 (Sonali-189) (SONALI-189),atm,Chattogram,Chattogram,"Related Branch: Port Branch, Chattogram",,24 Hours (Typical),0
+Port-04 (Sonali-190) (SONALI-190),atm,Chattogram,Chattogram,"Related Branch: Port Branch, Chattogram",,24 Hours (Typical),0
+Port-05 (Sonali-191) (SONALI-191),atm,Chattogram,Chattogram,"Related Branch: Port Branch, Chattogram",,24 Hours (Typical),0
+"Education Board (BISE) Building, Cumilla ATM (SObiA256)",atm,Cumilla,Chattogram,"Related Branch: B.I.S.E. Building Branch, Cumilla",,24 Hours (Typical),0
+"New Court Building, Rangamati (SOncbA305)",atm,Rangamati,Chattogram,"Related Branch: New Court Building Br, Rangamati",,24 Hours (Typical),0
+Brahmanbaria Branch NCR ATM (SObhbA99),atm,Brahmanbaria,Chattogram,Related Branch: Brahmanbaria Corporate Branch,,24 Hours (Typical),0
+Cox's Bazar Br_GRG_ZZ_ATM (SOcxA222),atm,Cox's Bazar,Chattogram,Related Branch: Cox's Bazar Branch,,24 Hours (Typical),0
+Cumilla Corporate NCR ATM (SOcomA107),atm,Cumilla,Chattogram,"Related Branch: Cumilla Corporate Branch, Cumilla",,24 Hours (Typical),0
+Comilla Court Building Br_GRG_ZZ_ATM (SOcoA199),atm,Cumilla,Chattogram,Related Branch: Court Building Br. Cumilla,,24 Hours (Typical),0
+Cumilla Corporate GRG ATM (SOcmA216),atm,Cumilla,Chattogram,"Related Branch: Cumilla Corporate Branch, Cumilla",,24 Hours (Typical),0
+Feni Br_GRG_ZZ_ATM (SOfiA221),atm,Feni,Chattogram,"Related Branch: Feni Branch, Feni",,24 Hours (Typical),0
+Khagrachari Branch ATM (SOkha294),atm,Khagrachari,Chattogram,"Related Branch: Khagrachari Branch, Khagrachari",,24 Hours (Typical),0
+Noakhali Branch GRG ATM (SOnaA272),atm,Noakhali,Chattogram,Related Branch: Noakhali Corporate Branch,,24 Hours (Typical),0
+Local Office Branch NCR ATM (SOlocA03),atm,Dhaka,Dhaka,"Related Branch: Local Office, Dhaka",,24 Hours (Typical),0
+"Mukarram Bhaban Gate, DU ATM (SOmukA58)",atm,Dhaka,Dhaka,Related Branch: Dhaka University Corporate Branch,,24 Hours (Typical),0
+BPO Shantinagar Branch ATM (BPsanA05),atm,Dhaka,Dhaka,Related Branch: Malibagh Branch,,24 Hours (Typical),0
+Lalmatia Branch ATM (SOlalA75),atm,Dhaka,Dhaka,"Related Branch: Lalmatia Branch, Dhaka",,24 Hours (Typical),0
+GAZIPUR HEAD POST OFFICE GATE ATM (BPO10),atm,Dhaka,Dhaka,Related Branch: Joydebpur Branch,,24 Hours (Typical),0
+"PATC BRANCH, Dhaka ATM (Sonali95)",atm,Dhaka,Dhaka,"Related Branch: PATC Branch, Dhaka",,24 Hours (Typical),0
+Ramna Corporate Branch NCR ATM (SOrmnA96),atm,Dhaka,Dhaka,"Related Branch: Ramna Corporate Branch, Dhaka",,24 Hours (Typical),0
+BUET Branch NCR ATM (SObueA97),atm,Dhaka,Dhaka,"Related Branch: BUET Branch, Dhaka",,24 Hours (Typical),0
+Dhaka Cantt. Corp. Branch NCR ATM (SObcbA100),atm,Dhaka,Dhaka,"Related Branch: Dhaka Cantt. Corp. Branch, Dhaka",,24 Hours (Typical),0
+Prime Minister Office NCR ATM (SOprmA101),atm,Dhaka,Dhaka,"Related Branch: Prime Minister's Office Corporate Branch, Dhaka",,24 Hours (Typical),0
+Dhaka University Campus Corp Branch ATM (SOducA103),atm,Dhaka,Dhaka,Related Branch: Dhaka University Campus Corp Branch,,24 Hours (Typical),0
+Sadarghat Corporate Branch NCR ATM (SOsadA105),atm,Dhaka,Dhaka,"Related Branch: Sadarghat Corporate Branch, Dhaka",,24 Hours (Typical),0
+"New Market NCR ATM, Dhaka (SOnewA106)",atm,Dhaka,Dhaka,"Related Branch: New Market Branch, Dhaka",,24 Hours (Typical),0
+BPO Wari NCR ATM (BPwarA13),atm,Dhaka,Dhaka,"Related Branch: Wari Branch, Dhaka",,24 Hours (Typical),0
+BPO Mohammadpur Bazar NCR ATM (BPmohA14),atm,Dhaka,Dhaka,"Related Branch: Mohammadpur Bazar Branch, Dhaka",,24 Hours (Typical),0
+B.I.S.E Branch NCR ATM (SObisA110),atm,Dhaka,Dhaka,"Related Branch: B.I.S.E Branch, Dhaka",,24 Hours (Typical),0
+Local Office 3rd NCR ATM (SOdbmA112),atm,Dhaka,Dhaka,"Related Branch: Local Office Branch, Dhaka",,24 Hours (Typical),0
+Dhanmondi Corp Branch NCR ATM (SOdhnA113),atm,Dhaka,Dhaka,"Related Branch: Dhanmondi Corp Branch, Dhaka",,24 Hours (Typical),0
+Staff College NCR-NW ATM (SOstA120),atm,Dhaka,Dhaka,"Related Branch: Uttara Model Town Branch, Dhaka",,24 Hours (Typical),0
+Savar Cantonment NCR-NW ATM (SOsaA121),atm,Dhaka,Dhaka,"Related Branch: Savar Cantonment Branch, Dhaka",,24 Hours (Typical),0
+Setu Bhaban NCR ATM (SOsbA142),atm,Dhaka,Dhaka,"Related Branch: Banani Branch, Dhaka",,24 Hours (Typical),0
+DC Hall Dhaka NCR-NW ATM (SOdcA145),atm,Dhaka,Dhaka,"Related Branch: District Council Hall Branch, Dhaka",,24 Hours (Typical),0
+Savar Branch NCR-NW ATM (SOsvA146),atm,Dhaka,Dhaka,"Related Branch: Savar, Dhaka",,24 Hours (Typical),0
+Mirpur Section-1 NCR ATM (SOmsA152),atm,Dhaka,Dhaka,Related Branch: Mirpur Section-1,,24 Hours (Typical),0
+"HAZRAT SHAHJALAL INT AIRPORT, DHAKA ATM (SOhsA157)",atm,Dhaka,Dhaka,"Related Branch: Hazrat Shahjalal Intl Airport, Dhaka",,24 Hours (Typical),0
+Jatio Sangsad NCR-NW ATM (SOjsA161),atm,Dhaka,Dhaka,"Related Branch: Jatio Sangsad Bhaban Branch, Dhaka",,24 Hours (Typical),0
+Begum Rokeya Sarani Branch ATM (SObrA173),atm,Dhaka,Dhaka,Related Branch: Begum Rokeya Sarani Branch,,24 Hours (Typical),0
+Manik Mia Avenue Br_GRG_ZZ_ATM (SOmmA171),atm,Dhaka,Dhaka,Related Branch: Manik Mia Avenue Branch,,24 Hours (Typical),0
+"Dilkusha Corp Br_GRG_ZZ_ATM, Dhaka (SOdcA195)",atm,Dhaka,Dhaka,"Related Branch: Dilkusha Corp Branch, Dhaka",,24 Hours (Typical),0
+"Shilpabhaban Corp_GRG_ZZ_ATM, Dhaka (SOsbA196)",atm,Dhaka,Dhaka,"Related Branch: Shilpabhaban Corp Branch, Dhaka",,24 Hours (Typical),0
+"Supreme Court Br_GRG_ZZ_ATM, Dhaka (SOspA197)",atm,Dhaka,Dhaka,"Related Branch: Supreme Court Branch, Dhaka",,24 Hours (Typical),0
+Mirpur Shilpa Elaka Br GRG ZZ ATM (SOmpA201),atm,Dhaka,Dhaka,Related Branch: Mirpur Shilpa Elaka Branch,,24 Hours (Typical),0
+Kurmitola Br_GRG_ZZ_ATM (SOkuA210),atm,Dhaka,Dhaka,"Related Branch: Kurmitola Br, Dhaka",,24 Hours (Typical),0
+Mohakhali Br_GRG_ZZ_ATM (SOmoA212),atm,Dhaka,Dhaka,"Related Branch: Mohakhali Branch, Dhaka",,24 Hours (Typical),0
+Mirpur Cantt. Br GRG_ZZ_ATM (SOmrA224),atm,Dhaka,Dhaka,Related Branch: Mirpur Cantonment Branch,,24 Hours (Typical),0
+NAM Bhaban GRG_ZZL ATM (SOjtA237),atm,Dhaka,Dhaka,"Related Branch: Jatio Sangsad Bhaban Branch, Dhaka",,24 Hours (Typical),0
+Wage Earners Corp. GRG_ZZ_ATM (SOwgA254),atm,Dhaka,Dhaka,Related Branch: Wage Earners Corp Branch,,24 Hours (Typical),0
+Tejgaon I/A Br. GRG ATM (SOtjA275),atm,Dhaka,Dhaka,Related Branch: Tejgaon Industrial Area Branch,,24 Hours (Typical),0
+"BLRI BRANCH, DHAKA ATM (SOblaA283)",atm,Dhaka,Dhaka,"Related Branch: PATC Branch, Dhaka",,24 Hours (Typical),0
+Joynagar Govt. Officer's Apartment Complex ATM (SOibA282),atm,Dhaka,Dhaka,"Related Branch: Ibrahimpur, Dhaka",,24 Hours (Typical),0
+Meherpur Branch ATM (SOmhA289),atm,Meherpur,Khulna,Related Branch: Meherpur Branch,,24 Hours (Typical),0
+BPO Uttara Model Town GRG ATM (BPumoA15),atm,Dhaka,Dhaka,"Related Branch: Uttara Model Town Branch, Dhaka",,24 Hours (Typical),0
+"Nayarhat Branch ATM, Dhaka (SOnhA309)",atm,Dhaka,Dhaka,"Related Branch: Nayarhat Branch, Dhaka",,24 Hours (Typical),0
+BPO Mirpur Section-1 GRG ATM (BPmirA16),atm,Dhaka,Dhaka,Related Branch: Mirpur Section-2,,24 Hours (Typical),0
+Faridpur Corporate Branch NCR-NW ATM (SOfrA131),atm,Faridpur,Dhaka,Related Branch: Faridpur Corporate Branch,,24 Hours (Typical),0
+B.A.R.I Branch ATM (SObarA94),atm,Gazipur,Dhaka,"Related Branch: B.A.R.I Branch, Gazipur",,24 Hours (Typical),0
+GAZIPUR COURT BUILDING Branch NCR ATM (SOgaA139),atm,Gazipur,Dhaka,Related Branch: Gazipur Court Building Branch,,24 Hours (Typical),0
+BOF Gazipur Cant NCR-NW ATM (SOgaA164),atm,Gazipur,Dhaka,Related Branch: B O F Gazipur Cant Br. Gazipur,,24 Hours (Typical),0
+"Station Road Br, Tongi_GRG_ZZ_ATM (SOtgA178)",atm,Gazipur,Dhaka,"Related Branch: Station Road Branch, Gazipur",,24 Hours (Typical),0
+National University Br GRG ATM (SOnuA311),atm,Gazipur,Dhaka,Related Branch: National University Branch,,24 Hours (Typical),0
+Gopalganj NCR-NW ATM (SOgpA140),atm,Gopalganj,Dhaka,"Related Branch: DC Complex Branch, Gopalganj",,24 Hours (Typical),0
+Gopalganj Br GRG ZZ ATM (sogpA182),atm,Gopalganj,Dhaka,Related Branch: Gopalganj Branch,,24 Hours (Typical),0
+Kishoreganj Branch NCR ATM (SokiA135),atm,Kishoreganj,Dhaka,Related Branch: Kishoreganj Branch,,24 Hours (Typical),0
+Madaripur Branch ATM (SOmdA263),atm,Madaripur,Dhaka,"Related Branch: Madaripur Branch, Madaripur",,24 Hours (Typical),0
+DC Office Manikganj NCR ATM (SOmanA111),atm,Manikganj,Dhaka,Related Branch: Manikganj Branch,,24 Hours (Typical),0
+Manikganj Branch GRG ATM (SOmkA214),atm,Manikganj,Dhaka,Related Branch: Manikganj Branch,,24 Hours (Typical),0
+Shivalaya Br Manikganj ATM (SOrlA266),atm,Manikganj,Dhaka,"Related Branch: Shivalaya Branch, Manikganj",,24 Hours (Typical),0
+Munshiganj Branch ATM (SOmunA91),atm,Munshiganj,Dhaka,Related Branch: Munshiganj Branch,,24 Hours (Typical),0
+Narayanganj Corp-2 NCR ATM (SOnarA104),atm,Narayanganj,Dhaka,Related Branch: Narayanganj Corp Branch,,24 Hours (Typical),0
+BPO Narsingdi Branch ATM-02 (BPnarA07),atm,Narsingdi,Dhaka,Related Branch: Narsingdi Branch,,24 Hours (Typical),0
+Belabo_B _GRG_ZZ_ATM (SObeA192),atm,Narsingdi,Dhaka,"Related Branch: Belabo Branch, Narsingdi",,24 Hours (Typical),0
+Narsingdi Br_GRG_ZZ_ATM (SOnaA209),atm,Narsingdi,Dhaka,"Related Branch: Narsingdi Branch, Narsingdi",,24 Hours (Typical),0
+Rajbari DC Office_NCR_NW ATM (SOrbA168),atm,Rajbari,Dhaka,"Related Branch: Rajbari Branch, Rajbari",,24 Hours (Typical),0
+PSC Branch NCR ATM (SOpscA109),atm,Dhaka,Dhaka,"Related Branch: PSC Branch, Savar",,24 Hours (Typical),0
+Shariatpur Branch ATM (SOsrtA73),atm,Shariatpur,Dhaka,"Related Branch: Shariatpur Branch, Shariatpur",,24 Hours (Typical),0
+Tangail Corp Br_GRG_ZZ_ATM (SOtaA211),atm,Tangail,Dhaka,Related Branch: Tangail Corp Branch,,24 Hours (Typical),0
+Ghatail Br_GRG_ZZ_ATM (SOgtA213),atm,Tangail,Dhaka,"Related Branch: Ghatail Branch, Tangail",,24 Hours (Typical),0
+"Nagarpur Bazar, NAGARPUR ATM (SOngA240)",atm,Tangail,Dhaka,Related Branch: Nagarpur Br. Tangail,,24 Hours (Typical),0
+BAGERHAT BRANCH ATM (SObagA67),atm,Bagerhat,Khulna,"Related Branch: Bagerhat Branch, Bagerhat",,24 Hours (Typical),0
+"DC Office NCR ATM, Bagerhat (SOdcA149)",atm,Bagerhat,Khulna,"Related Branch: Court Building Branch, Bagerhat",,24 Hours (Typical),0
+"Maysha Plaza, Chitalmari Bazar, Bagerhat ATM (Sonali257)",atm,Bagerhat,Khulna,"Related Branch: Chitalmari Bazar Branch, Bagerhat",,24 Hours (Typical),0
+"Court Building Branch ATM, Chuadanga (SOcuA124)",atm,Chuadanga,Khulna,"Related Branch: Court Building Branch, Chuadanga",,24 Hours (Typical),0
+Jibannagar Br. GRG_ZZL ATM (SOjiA243),atm,Chuadanga,Khulna,"Related Branch: Jibannagar Branch, Chuadanga",,24 Hours (Typical),0
+Jashore Corporate NCR-NW ATM (SOjsA126),atm,Jashore,Khulna,"Related Branch: Jashore Corp Branch, Jashore",,24 Hours (Typical),0
+Jashore Collectorate Br_GRG_ZZ_ATM (SOjsA181),atm,Jashore,Khulna,Related Branch: Jashore Collectorate Branch,,24 Hours (Typical),0
+Education Board Jashore GRG ATM (SObiA269),atm,Jashore,Khulna,"Related Branch: BISE Branch, Jashore",,24 Hours (Typical),0
+Chowgacha Branch GRG ATM (SOcwA278),atm,Jashore,Khulna,"Related Branch: Chowgacha Branch, Jashore",,24 Hours (Typical),0
+Monirampur Br GRG ATM (SOmoA288),atm,Jashore,Khulna,"Related Branch: Monirampur Branch, Jashore",,24 Hours (Typical),0
+Noapara Branch GRG ATM (SOnpA293),atm,Jashore,Khulna,"Related Branch: Noapara Branch, Jashore South",,24 Hours (Typical),0
+Jhenaidah Br GRG ZZ ATM (SojhA174),atm,Jhenaidah,Khulna,"Related Branch: Jhenaidah Br, Jhenaidah",,24 Hours (Typical),0
+Jhenaidah DC Office GRG ZZ ATM (SOjnA185),atm,Jhenaidah,Khulna,"Related Branch: Jhenaidah Br, Jhenaidah",,24 Hours (Typical),0
+HATGOPALPUR BRANCH ATM (SOhtA193),atm,Jhenaidah,Khulna,"Related Branch: Hatgopalpur Branch, Jhenaidah",,24 Hours (Typical),0
+Moheshpur Branch GRG ATM (SOmhA271),atm,Jhenaidah,Khulna,Related Branch: Moheshpur Branch,,24 Hours (Typical),0
+Khulna Corporate NCR-NW ATM (SoKuA127),atm,Khulna,Khulna,Related Branch: Khulna Corporate,,24 Hours (Typical),0
+Boyra Br. GRG_ZZL ATM (SOboA239),atm,Khulna,Khulna,"Related Branch: Boyra Branch, Khulna",,24 Hours (Typical),0
+Khulna Corporate GRG ZZL ATM (SoKnA249),atm,Khulna,Khulna,Related Branch: Khulna Corporate,,24 Hours (Typical),0
+"KDA New Market Branch, Khulna ATM (SOkdA296)",atm,Khulna,Khulna,"Related Branch: KDA New Market Branch, Khulna",,24 Hours (Typical),0
+Kushtia Br_GRG_ZZ_ATM (SOksA180),atm,Kushtia,Khulna,Related Branch: Kushtia Branch,,24 Hours (Typical),0
+Kushtia Court Building Br_GRG_ZZ_ATM (SOkkA207),atm,Kushtia,Khulna,"Related Branch: Court Building Branch, Kushtia",,24 Hours (Typical),0
+Magura Branch ATM (SOmagA89),atm,Magura,Khulna,"Related Branch: Magura Branch, Magura",,24 Hours (Typical),0
+Shalikha Branch GRG ATM (SOslA277),atm,Magura,Khulna,"Related Branch: Shalikha Branch, Magura",,24 Hours (Typical),0
+Meherpur DC Office NCR ATM (SOmeA156),atm,Meherpur,Khulna,Related Branch: Meherpur DC Office,,24 Hours (Typical),0
+Gangni Branch GRG ATM (SOgnA268),atm,Meherpur,Khulna,"Related Branch: Gangni Branch, Meherpur",,24 Hours (Typical),0
+Narail Branch ATM (SOnarA92),atm,Narail,Khulna,"Related Branch: Narail Branch, Narail",,24 Hours (Typical),0
+Narail DC Office NCR ATM (SOnaA159),atm,Narail,Khulna,"Related Branch: Narail Branch, Narail",,24 Hours (Typical),0
+Satkhira Branch ATM (SOsatA87),atm,Satkhira,Khulna,"Related Branch: Satkhira Branch, Satkhira",,24 Hours (Typical),0
+Kaliganj Branch ATM (SOkgA262),atm,Satkhira,Khulna,"Related Branch: Kaliganj Branch, Satkhira",,24 Hours (Typical),0
+"Mirpur Branch, Kushtia ATM (SOmkA251)",atm,Kushtia,Khulna,"Related Branch: Mirpur Branch, Kushtia",,24 Hours (Typical),0
+"Dewanganj Bazar Br, Jamalpur ATM (SOdwnA108)",atm,Jamalpur,Mymensingh,"Related Branch: Dewanganj Bazar Br, Jamalpur",,24 Hours (Typical),0
+Jamalpur Branch NCR-NW ATM (SOjmA137),atm,Jamalpur,Mymensingh,Related Branch: Jamalpur Corporate Branch,,24 Hours (Typical),0
+Jamalpur DC Office_GRG_ZZ_ATM (SOjpA217),atm,Jamalpur,Mymensingh,Related Branch: Jamalpur Corporate Branch,,24 Hours (Typical),0
+"Mymensingh Bazar Post Office, MBC ATM (BPmymA08)",atm,Mymensingh,Mymensingh,Related Branch: Mymensingh Business Center Branch,,24 Hours (Typical),0
+Mymensingh Corp. NCR-NW ATM (SOmmA133),atm,Mymensingh,Mymensingh,Related Branch: Mymensingh Corp. Branch,,24 Hours (Typical),0
+JKKNI University NCR-NW ATM (SOjkA136),atm,Mymensingh,Mymensingh,Related Branch: Jatiya Kabi Kazi Nazrul Islam University Branch,,24 Hours (Typical),0
+BPO Netrokona Branch ATM (BPnetA06),atm,Netrokona,Mymensingh,Related Branch: Netrokona Branch,,24 Hours (Typical),0
+Netrokona Br GRG ATM (SOneA198),atm,Netrokona,Mymensingh,"Related Branch: Netrokona Branch, Netrokona",,24 Hours (Typical),0
+Sherpur Branch ATM (SOsrpA80),atm,Sherpur,Mymensingh,"Related Branch: Sherpur Br, Sherpur",,24 Hours (Typical),0
+DC Office Sherpur ATM (SOsrA177),atm,Sherpur,Mymensingh,"Related Branch: Sherpur Br, Sherpur",,24 Hours (Typical),0
+Pally Unnayan Academy ATM (SOpuaA66),atm,Bogura,Rajshahi,"Related Branch: Pally Unnayan Academy Branch, Bogura",,24 Hours (Typical),0
+Medical Hospital 2 No Gate ATM (SOzrmA83),atm,Bogura,Rajshahi,Related Branch: Shahid Ziaur Rahman Medical College Hospital,,24 Hours (Typical),0
+Bogura Bazar Branch ATM (SObogA85),atm,Bogura,Rajshahi,"Related Branch: Bogura Bazar Branch, Bogura",,24 Hours (Typical),0
+Bogura Corporate NCR NW ATM (SObcA143),atm,Bogura,Rajshahi,"Related Branch: Bogura Corporate Branch, Bogura",,24 Hours (Typical),0
+DC Office Bogura NCR ATM (SObcA155),atm,Bogura,Rajshahi,"Related Branch: Bogura Corporate Branch, Bogura",,24 Hours (Typical),0
+SACS Branch Bogura GRG ATM (SOsaA295),atm,Bogura,Rajshahi,"Related Branch: Syed Ahmed Station College Branch, Bogura",,24 Hours (Typical),0
+Chapainawabganj Br GRG_ZZ_ATM (SOcpA230),atm,Chapainawabganj,Rajshahi,Related Branch: Chapainawabganj Branch,,24 Hours (Typical),0
+Rohanpur Branch GRG ATM (SOroA292),atm,Chapainawabganj,Rajshahi,Related Branch: Rohanpur Branch,,24 Hours (Typical),0
+Sonali Bank PLC Joypurhat Branch ATM (SOjoyA90),atm,Joypurhat,Rajshahi,Related Branch: Joypurhat Branch,,24 Hours (Typical),0
+"DC Office, Naogaon NCR ATM (SOngA151)",atm,Naogaon,Rajshahi,"Related Branch: Naogaon Branch, Naogaon",,24 Hours (Typical),0
+Atrai Br_GRG_ZZ_ATM (SOatA184),atm,Naogaon,Rajshahi,"Related Branch: Atrai Branch, Naogaon",,24 Hours (Typical),0
+Porsha Br_GRG_ZZ_ATM (SOprA183),atm,Naogaon,Rajshahi,"Related Branch: Porsha Branch, Naogaon",,24 Hours (Typical),0
+"Dhamoirhat Branch, Naogaon ATM (SOdhA228)",atm,Naogaon,Rajshahi,"Related Branch: Dhamoirhat Branch, Naogaon",,24 Hours (Typical),0
+Patnitola Br GRG_ZZ_ATM (SOptA232),atm,Naogaon,Rajshahi,"Related Branch: Patnitola Branch, Naogaon",,24 Hours (Typical),0
+Raninagar Branch ATM (SOrnA233),atm,Naogaon,Rajshahi,"Related Branch: Raninagar Branch, Naogaon",,24 Hours (Typical),0
+Mohadebpur Br GRG_ZZ_ATM (SOmoA236),atm,Naogaon,Rajshahi,"Related Branch: Mohadebpur Branch, Naogaon",,24 Hours (Typical),0
+Manda Br. GRG_ZZL ATM (SOmaA244),atm,Naogaon,Rajshahi,"Related Branch: Manda Branch, Naogaon",,24 Hours (Typical),0
+"Badalgachi Branch, Naogaon ATM (SObdA250)",atm,Naogaon,Rajshahi,"Related Branch: Badalgachi Branch, Naogaon",,24 Hours (Typical),0
+"New Market, Sapahar, Naogaon ATM (SOsbA280)",atm,Naogaon,Rajshahi,"Related Branch: Sapahar Branch, Naogaon",,24 Hours (Typical),0
+Singra Branch GRG_ZZ_ATM (SOsgA234),atm,Natore,Rajshahi,Related Branch: Singra Branch,,24 Hours (Typical),0
+Phulbagan Branch GRG_ZZ_ATM (SOpbA253),atm,Natore,Rajshahi,"Related Branch: Phulbagan Branch, Natore",,24 Hours (Typical),0
+Natore Branch GRG ATM (SOntA310),atm,Natore,Rajshahi,"Related Branch: Natore Branch, Natore",,24 Hours (Typical),0
+"DC Office, Pabna NCR-NW ATM (SOdcA147)",atm,Pabna,Rajshahi,"Related Branch: Zilla Board Branch, Pabna",,24 Hours (Typical),0
+Pabna Br_GRG_ZZ_ATM (SOppA208),atm,Pabna,Rajshahi,"Related Branch: Pabna Branch, Pabna",,24 Hours (Typical),0
+Ishwardi Branch GRG ATM (SOibA308),atm,Pabna,Rajshahi,"Related Branch: Ishwardi Branch, Pabna",,24 Hours (Typical),0
+Rajshahi Corporate Branch NCR ATM (SOrjA141),atm,Rajshahi,Rajshahi,"Related Branch: Rajshahi Corporate Branch, Rajshahi",,24 Hours (Typical),0
+Mohanpur Branch ATM (sonali231),atm,Rajshahi,Rajshahi,"Related Branch: Mohanpur Branch, Rajshahi",,24 Hours (Typical),0
+Court Building Branch Rajshahi GRG ATM (SOcrA279),atm,Rajshahi,Rajshahi,"Related Branch: Court Building Branch, Rajshahi",,24 Hours (Typical),0
+"Greater Road Branch, Rajshahi ATM (SOrjA285)",atm,Rajshahi,Rajshahi,"Related Branch: Greater Road Branch, Rajshahi",,24 Hours (Typical),0
+Tarash Br GRG_ZZ_ATM (SotrA235),atm,Sirajganj,Rajshahi,"Related Branch: Tarash Branch, Sirajganj",,24 Hours (Typical),0
+"Chandaikona Bazar, Raiganj, Sirajganj ATM (SOckA255)",atm,Sirajganj,Rajshahi,"Related Branch: Chandaikona Branch, Sirajganj",,24 Hours (Typical),0
+ULLAPARA BRANCH ATM (SOupA304),atm,Sirajganj,Rajshahi,Related Branch: Ullapara Branch,,24 Hours (Typical),0
+Sirajganj Branch ATM (SOsrA200),atm,Sirajganj,Rajshahi,"Related Branch: Sirajganj Branch, Sirajganj",,24 Hours (Typical),0
+Court Building Sirajganj Branch ATM (SOcbA258),atm,Sirajganj,Rajshahi,Related Branch: Sirajganj Court Bhaban Branch,,24 Hours (Typical),0
+Dinajpur Corp NCR-NW ATM (SOdiA138),atm,Dinajpur,Rangpur,"Related Branch: Dinajpur Corporate Br, Dinajpur",,24 Hours (Typical),0
+Swapnapuri-Dinajpur NCR ATM (SOsdA153),atm,Dinajpur,Rangpur,Related Branch: Aftabganj Branch,,24 Hours (Typical),0
+Birganj Br. NCR-NW ATM (SObrA163),atm,Dinajpur,Rangpur,"Related Branch: Birganj Branch, Dinajpur",,24 Hours (Typical),0
+Fulbari NCR_NW ATM (SOfbA160),atm,Dinajpur,Rangpur,"Related Branch: Fulbari Branch, Dinajpur",,24 Hours (Typical),0
+Dinajpur DC Office Premises ATM Booth (SOdcA215),atm,Dinajpur,Rangpur,"Related Branch: Court Building Branch, Dinajpur",,24 Hours (Typical),0
+Birol Br_GRG_ZZ_ATM (SObrA218),atm,Dinajpur,Rangpur,"Related Branch: Birol Branch, Dinajpur",,24 Hours (Typical),0
+Osmanpur GRG_ZZ_ATM (SOopA264),atm,Dinajpur,Rangpur,"Related Branch: Osmanpur Branch, Dinajpur",,24 Hours (Typical),0
+Gaibandha DC Office NCR-NW ATM (SOgbA119),atm,Gaibandha,Rangpur,Related Branch: Gaibandha Branch,,24 Hours (Typical),0
+Gaibandha Branch_NCR ATM (SOgbA150),atm,Gaibandha,Rangpur,Related Branch: Gaibandha Branch,,24 Hours (Typical),0
+Kurigram Branch NCR ATM (SOkuA118),atm,Kurigram,Rangpur,Related Branch: Kurigram Branch,,24 Hours (Typical),0
+Kurigram DC Office NCR-NW ATM (SOkgA130),atm,Kurigram,Rangpur,Related Branch: Kurigram Branch,,24 Hours (Typical),0
+Rajibpur Br. Kurigram ATM (SOrjA265),atm,Kurigram,Rangpur,Related Branch: Rajibpur Br. Kurigram,,24 Hours (Typical),0
+"DC Office, Lalmonirhat NCR ATM (SOdcA154)",atm,Lalmonirhat,Rangpur,Related Branch: Lalmonirhat Branch,,24 Hours (Typical),0
+Kakina Bazar Br_GRG_ZZ_ATM (SOkkA176),atm,Lalmonirhat,Rangpur,Related Branch: Kakina Bazar Branch,,24 Hours (Typical),0
+Lalmonirhat Branch GRG ATM (SOlmA252),atm,Lalmonirhat,Rangpur,Related Branch: Lalmonirhat Branch,,24 Hours (Typical),0
+Saidpur Br NCR ATM (Sonali167),atm,Nilphamari,Rangpur,"Related Branch: Saidpur Branch, Nilphamari",,24 Hours (Typical),0
+Nilphamari Bazar Br_GRG_ZZ_ATM (SOnfA179),atm,Nilphamari,Rangpur,"Related Branch: Nilphamari Bazar Branch, Nilphamari",,24 Hours (Typical),0
+NILPHAMARI SONALI ATM 220 (SONALI ATM 220),atm,Nilphamari,Rangpur,"Related Branch: Nilphamari Branch, Nilphamari",,24 Hours (Typical),0
+Dimla Branch ATM (SOdmA247),atm,Nilphamari,Rangpur,"Related Branch: Dimla Branch, Nilphamari",,24 Hours (Typical),0
+Jaldhaka Br. GRG_ZZL ATM (SOjdA248),atm,Nilphamari,Rangpur,"Related Branch: Jaldhaka Branch, Nilphamari",,24 Hours (Typical),0
+Kishoreganj Br GRG ATM (SOksA273),atm,Nilphamari,Rangpur,"Related Branch: Kishoreganj Branch, Nilphamari",,24 Hours (Typical),0
+Sonali Bank PLC Boda Branch ATM (SOboA227),atm,Panchagarh,Rangpur,"Related Branch: Boda Branch, Panchagarh",,24 Hours (Typical),0
+"DC Office, Panchagarh ATM (SOpcA229)",atm,Panchagarh,Rangpur,"Related Branch: Panchagarh Branch, Panchagarh",,24 Hours (Typical),0
+Sonali Bank PLC Panchagarh Branch ATM (SOPAN303),atm,Panchagarh,Rangpur,"Related Branch: Panchagarh Branch, Panchagarh",,24 Hours (Typical),0
+BPO Kachari Bazar Branch ATM (BPkchA11),atm,Rangpur,Rangpur,"Related Branch: Kacharibazar Branch, Rangpur",,24 Hours (Typical),0
+Rangpur Corp-2 NCR ATM (SOranA102),atm,Rangpur,Rangpur,"Related Branch: Rangpur Corporate Branch, Rangpur",,24 Hours (Typical),0
+Rangpur DC Office NCR-NW ATM (SOrnA144),atm,Rangpur,Rangpur,"Related Branch: Kacharibazar Branch, Rangpur",,24 Hours (Typical),0
+Rangpur Corp NW_NCR ATM-2 (SOrnA158),atm,Rangpur,Rangpur,"Related Branch: Rangpur Corporate Branch, Rangpur",,24 Hours (Typical),0
+Pirgacha Br. NCR-NW ATM (SOprA162),atm,Rangpur,Rangpur,Related Branch: Pirgacha Branch,,24 Hours (Typical),0
+Pirganj Br_GRG_ZZ_ATM (SOpgA204),atm,Rangpur,Rangpur,"Related Branch: Pirganj Branch, Rangpur",,24 Hours (Typical),0
+Mithapukur Branch GRG_ZZ_ATM (SOmpA223),atm,Rangpur,Rangpur,"Related Branch: Mithapukur Branch, Rangpur",,24 Hours (Typical),0
+"Kaunia Branch, Rangpur ATM (Sonali246)",atm,Rangpur,Rangpur,"Related Branch: Kaunia Branch, Rangpur",,24 Hours (Typical),0
+Jaygirhat Branch ATM (SOjaA274),atm,Rangpur,Rangpur,"Related Branch: Jaygirhat Branch, Rangpur",,24 Hours (Typical),0
+Sonali Bank PLC Haripur Branch ATM (SOhpA260),atm,Thakurgaon,Rangpur,"Related Branch: Haripur Branch, Thakurgaon",,24 Hours (Typical),0
+Sonali Bank PLC Goreyahat Branch ATM (SOghA261),atm,Thakurgaon,Rangpur,"Related Branch: Goreyahat Branch, Thakurgaon",,24 Hours (Typical),0
+Sonali Bank PLC Thakurgaon Branch ATM (SOTHA302),atm,Thakurgaon,Rangpur,"Related Branch: Thakurgaon Branch, Thakurgaon",,24 Hours (Typical),0
+Chapainawabganj Branch ATM (SOchpA65),atm,Chapainawabganj,Rajshahi,Related Branch: Chapainawabganj Branch,,24 Hours (Typical),0
+Habiganj Br_GRG_ZZ_ATM (SOhgA219),atm,Habiganj,Sylhet,"Related Branch: Habiganj Branch, Habiganj",,24 Hours (Typical),0
+"Court Road, Moulvibazar Branch GRG ATM (SOmbA286)",atm,Moulvibazar,Sylhet,"Related Branch: Court Road Branch, Moulvibazar",,24 Hours (Typical),0
+"Moulvibazar, Sylhet ATM (SOmoA307)",atm,Moulvibazar,Sylhet,Related Branch: Moulvibazar Branch,,24 Hours (Typical),0
+Sunamganj Branch ATM (SOsunA93),atm,Sunamganj,Sylhet,"Related Branch: Sunamganj Branch, Sunamganj",,24 Hours (Typical),0
+Sunamganj DC Office_GRG_ZZ ATM (SOsdA172),atm,Sunamganj,Sylhet,Related Branch: Sunamganj DC Office,,24 Hours (Typical),0
+Sunamganj Branch GRG ATM (SOsmA276),atm,Sunamganj,Sylhet,"Related Branch: Sunamganj Branch, Sunamganj",,24 Hours (Typical),0
+Sylhet Corporate Branch ATM Booth (SOsylA114),atm,Sylhet,Sylhet,Related Branch: Sylhet Corporate Branch,,24 Hours (Typical),0
+Sylhet Cantonment NCR-NW ATM (SOscA123),atm,Sylhet,Sylhet,"Related Branch: Sylhet Cant Branch, Sylhet",,24 Hours (Typical),0
+SUST NCR-NW ATM (SOsuA122),atm,Sylhet,Sylhet,"Related Branch: SUST, Sylhet",,24 Hours (Typical),0
+Fenchuganj Sarkarkhana NCR-NW ATM (SOfeA134),atm,Sylhet,Sylhet,"Related Branch: Fenchuganj Sarkarkhana Branch, Sylhet",,24 Hours (Typical),0
+Beanibazar Br_GRG_ZZ_ATM (SObbA169),atm,Sylhet,Sylhet,"Related Branch: Beanibazar Branch, Sylhet",,24 Hours (Typical),0
+"Dargagate Br ATM, Amborkhana (SodrA175)",atm,Sylhet,Sylhet,Related Branch: Dargagate Branch,,24 Hours (Typical),0
+"Court Building Branch, Sylhet ATM (SOsyA225)",atm,Sylhet,Sylhet,"Related Branch: Court Building Branch, Sylhet",,24 Hours (Typical),0
+Sylhet MAG Osmani Medical Br GRG ATM (SOmoA299),atm,Sylhet,Sylhet,Related Branch: Sylhet MAG Osmani Medical College Hospital Branch,,24 Hours (Typical),0
+Jaintapur Br GRG_ZZ ATM (SOjtA170),atm,Sylhet,Sylhet,"Related Branch: Jaintapur Branch, Sylhet",,24 Hours (Typical),0
+Ulipur Br GRG_ZZL ATM (SOupA226),atm,Kurigram,Rangpur,"Related Branch: Ulipur Branch, Kurigram",,24 Hours (Typical),0
+Sonargaon Br. GRG_ZZL ATM (SOsgA238),atm,Narayanganj,Dhaka,Related Branch: Sonargaon Branch,,24 Hours (Typical),0
+Aditmari Br. GRG_ZZL ATM (SOadA241),atm,Lalmonirhat,Rangpur,"Related Branch: Aditmari Branch, Lalmonirhat",,24 Hours (Typical),0
+Segunbagicha Br. GRG_ZZL ATM (SOseA242),atm,Dhaka,Dhaka,"Related Branch: Segunbagicha Branch, Dhaka",,24 Hours (Typical),0
+Court Building Br Narsingdi GRG_ZZ_ATM (SOcnA259),atm,Narsingdi,Dhaka,"Related Branch: Court Building Branch, Narsingdi",,24 Hours (Typical),0
+Court Building Br Faridpur GRG ATM (SOfdA281),atm,Faridpur,Dhaka,"Related Branch: Court Building Br, Faridpur",,24 Hours (Typical),0
+Chuadanga Branch GRG ATM (SOchA301),atm,Chuadanga,Khulna,"Related Branch: Chuadanga Branch, Chuadanga",,24 Hours (Typical),0

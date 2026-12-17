@@ -1,0 +1,58 @@
+Sonali Bank PLC — Official Corporate Overview, History, Subsidiaries & SWIFT Codes
+Official Sources:
+- https://www.sonalibank.com.bd/overview.php
+- https://www.sonalibank.com.bd/swift_branch.php
+
+History & Legal Status:
+- Established soon after the independence of Bangladesh under the Banks' Nationalization Order 1972 (Presidential Order-26) by liquidating National Bank of Pakistan, Premier Bank, and Bank of Bahawalpur.
+- Converted to a Public Limited Company (100% government-owned) and began functioning as Sonali Bank Limited on November 15, 2007 (now Sonali Bank PLC).
+- Governed by a Board of Directors consisting of 11 members, headed by the Managing Director.
+- Head Office: Motijheel, Dhaka, Bangladesh.
+
+Capital Structure:
+- Authorised Capital: BDT 6,000.00 Crore
+- Paid-up Capital: BDT 4,530.00 Crore
+
+Branch & Office Network:
+- Total Branches: 1,235 (1,233 local + 2 foreign)
+- Local Branches: 697 Rural Branches + 536 Urban Branches
+- General Manager (GM) Offices: 18
+- Principal Offices: 69
+- Foreign Correspondents: 639
+
+Subsidiaries & Associates:
+- Sonali Exchange Company Incorporated (SECI) — 10 branches in the USA
+- Sonali Investment Limited (Merchant Banking) — 4 branches in Dhaka (Motijheel, Paltan, Uttara, Mirpur) and 1 branch in Khulna
+- Sonali Bangladesh (UK) Limited — 2 branches in the UK
+- Sonali Pay UK Limited
+- Associate: Sonali Intellect Limited
+
+Representative Offices (3):
+- Jeddah, Kingdom of Saudi Arabia (1)
+- Riyadh, Kingdom of Saudi Arabia (1)
+- Kuwait (1)
+
+Official SWIFT Codes (23 Branches/Offices):
+1. Sonali Bank PLC, Head Office, Dhaka: BSONBDDH
+2. T.M.D (FCMD), H.O.: BSONBDDHFCD
+3. Local Office Branch, Dhaka: BSONBDDHLOD
+4. Foreign Exchange Corporate Branch, Dhaka: BSONBDDHFEB
+5. Ramna Corporate Branch, Dhaka: BSONBDDHRAM
+6. B.B Avenue Corporate Branch, Dhaka: BSONBDDHBBA
+7. Wage Earner's Corporate Branch, Dhaka: BSONBDDHWEB
+8. Dhaka Cantt. Corp. Branch: BSONBDDHCNT
+9. Sadarghat Corp. Branch: BSONBDDHSDR
+10. Shilpa Bhaban Corporate Branch, Dhaka: BSONBDDHSLP
+11. Dilkusha Corporate Branch, Dhaka: BSONBDDHDIL
+12. Narayanganj Corporate Branch: BSONBDDHNAR
+13. Ladies Br. Narayanganj: BSONBDDHLAD
+14. K.C. Dey Road Corporate Branch, Chattogram: BSONBDDHCTG
+15. Agrabad Corporate Branch, Chattogram: BSONBDDHAGR
+16. Khatunganj Branch, Chattogram: BSONBDDHKHA
+17. Khulna Corporate Branch: BSONBDDHKHU
+18. Daulatpur Branch, Khulna: BSONBDDHDAU
+19. Rajshahi Corp. Branch: BSONBDDHRAJ
+20. Bogura Corp. Branch: BSONBDDHBOG
+21. Rangpur Corp. Branch: BSONBDDHRNG
+22. Dargagate Corp. Branch, Sylhet: BSONBDDHDGT
+23. Sonali Bank PLC, Kolkata Branch, India: BSONINCC
